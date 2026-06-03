@@ -1,0 +1,1698 @@
+,entity,code,year,adult_literacy_both,youth_literacy_male,youth_literacy_female,owid_region
+1,Afghanistan,AFG,2011,31.0,62.0,32.0,Asia
+2,Afghanistan,AFG,2015,33.75384,57.73505,25.48416,Asia
+3,Afghanistan,AFG,2021,37.0,71.0,42.0,Asia
+4,Afghanistan,AFG,2022,33.75384,83.4,44.17171,Asia
+5,Albania,ALB,2001,99.0,99.0,99.0,Europe
+6,Albania,ALB,2005,97.0,99.0,99.49,Europe
+7,Albania,ALB,2008,96.0,99.0,99.0,Europe
+8,Albania,ALB,2009,97.0,94.82,96.61,Europe
+9,Albania,ALB,2011,97.0,99.0,99.0,Europe
+10,Albania,ALB,2012,97.0,99.0,99.0,Europe
+11,Albania,ALB,2017,98.81623,98.58999,99.52556,Europe
+13,Algeria,DZA,2002,70.0,94.0,86.0,Africa
+14,Algeria,DZA,2006,73.0,94.0,89.0,Africa
+15,Algeria,DZA,2008,75.0,96.0,92.0,Africa
+16,Algeria,DZA,2019,73.0,64.79,97.9897,Africa
+18,Angola,AGO,2001,67.0,84.0,63.0,Africa
+19,Angola,AGO,2014,66.0,85.0,71.0,Africa
+20,Angola,AGO,2015,66.23586,83.96919,67.4276,Africa
+24,Argentina,ARG,1991,96.0,98.0,99.0,South America
+25,Argentina,ARG,2001,97.0,99.0,99.0,South America
+27,Armenia,ARM,2000,100.0,100.0,100.0,Asia
+28,Armenia,ARM,2001,99.0,100.0,100.0,Asia
+29,Armenia,ARM,2011,100.0,100.0,100.0,Asia
+30,Armenia,ARM,2016,100.0,100.0,100.0,Asia
+31,Armenia,ARM,2017,100.0,100.0,100.0,Asia
+32,Armenia,ARM,2020,100.0,100.0,100.0,Asia
+33,Armenia,ARM,2022,99.825,99.64871,99.91656,Asia
+34,Aruba,ABW,2000,97.0,99.0,99.0,North America
+35,Aruba,ABW,2010,97.0,99.0,99.0,North America
+36,Azerbaijan,AZE,1999,99.0,100.0,100.0,Asia
+37,Azerbaijan,AZE,2006,100.0,100.0,100.0,Asia
+38,Azerbaijan,AZE,2007,100.0,100.0,100.0,Asia
+39,Azerbaijan,AZE,2009,100.0,100.0,100.0,Asia
+40,Azerbaijan,AZE,2010,100.0,100.0,100.0,Asia
+41,Azerbaijan,AZE,2011,100.0,100.0,100.0,Asia
+42,Azerbaijan,AZE,2012,100.0,100.0,100.0,Asia
+43,Azerbaijan,AZE,2013,100.0,100.0,100.0,Asia
+44,Azerbaijan,AZE,2014,100.0,100.0,100.0,Asia
+45,Azerbaijan,AZE,2015,100.0,100.0,100.0,Asia
+46,Azerbaijan,AZE,2016,100.0,100.0,100.0,Asia
+47,Azerbaijan,AZE,2017,100.0,100.0,100.0,Asia
+48,Azerbaijan,AZE,2019,100.0,100.0,100.0,Asia
+49,Azerbaijan,AZE,2023,100.0,100.0,100.0,Asia
+51,Bahrain,BHR,1991,84.0,97.0,97.0,Asia
+52,Bahrain,BHR,2001,87.0,97.0,97.0,Asia
+53,Bahrain,BHR,2022,98.0,99.0,99.0,Asia
+54,Bahrain,BHR,2023,98.0,99.0,99.0,Asia
+56,Bangladesh,BGD,1991,35.0,52.0,38.0,Asia
+57,Bangladesh,BGD,2000,69.0,100.0,100.0,Asia
+58,Bangladesh,BGD,2001,47.0,67.0,60.0,Asia
+59,Bangladesh,BGD,2006,69.0,90.755,87.2,Asia
+60,Bangladesh,BGD,2007,69.0,90.51,77.09,Asia
+61,Bangladesh,BGD,2011,59.0,76.0,80.0,Asia
+62,Bangladesh,BGD,2012,58.0,76.0,79.0,Asia
+63,Bangladesh,BGD,2013,61.0,84.0,87.0,Asia
+64,Bangladesh,BGD,2014,61.0,85.0,86.0,Asia
+65,Bangladesh,BGD,2015,65.0,86.0,90.0,Asia
+66,Bangladesh,BGD,2016,73.0,91.0,94.0,Asia
+67,Bangladesh,BGD,2017,73.0,92.0,94.0,Asia
+68,Bangladesh,BGD,2018,74.0,92.0,95.0,Asia
+69,Bangladesh,BGD,2019,75.0,94.0,96.0,Asia
+70,Bangladesh,BGD,2020,75.0,93.0,96.0,Asia
+71,Bangladesh,BGD,2021,76.0,94.0,96.0,Asia
+72,Bangladesh,BGD,2022,79.0,92.0,94.0,Asia
+76,Belarus,BLR,1999,100.0,100.0,100.0,Europe
+77,Belarus,BLR,2005,100.0,100.0,99.98,Europe
+78,Belarus,BLR,2009,100.0,100.0,100.0,Europe
+79,Belarus,BLR,2012,100.0,100.0,100.0,Europe
+80,Belarus,BLR,2019,100.0,100.0,100.0,Europe
+81,Belize,BLZ,1991,70.0,77.0,78.0,North America
+82,Belize,BLZ,2006,80.45802,87.41409,95.13,North America
+83,Belize,BLZ,2011,80.45802,87.41409,96.6,North America
+84,Belize,BLZ,2015,90.91604,97.82818,98.07905,North America
+86,Benin,BEN,1992,27.0,55.0,27.0,Africa
+87,Benin,BEN,2001,41.352689999999996,61.08,31.85,Africa
+88,Benin,BEN,2002,35.0,59.0,33.0,Africa
+89,Benin,BEN,2006,41.352689999999996,72.07,39.53,Africa
+90,Benin,BEN,2017,38.87121,66.79979,50.98536,Africa
+91,Benin,BEN,2019,48.99828,76.35444,62.76271,Africa
+92,Benin,BEN,2021,43.83417,70.96799,59.18644,Africa
+93,Benin,BEN,2022,51.37877,74.60011,67.93813,Africa
+94,Bhutan,BTN,2005,53.0,80.0,68.0,Asia
+95,Bhutan,BTN,2010,55.0,90.0,63.34,Asia
+96,Bhutan,BTN,2012,55.0,90.0,82.0,Asia
+97,Bhutan,BTN,2017,67.0,93.0,93.0,Asia
+99,Bolivia,BOL,1992,80.0,96.0,92.0,South America
+100,Bolivia,BOL,2000,91.0,98.4,96.3,South America
+101,Bolivia,BOL,2001,87.0,98.2,96.5,South America
+102,Bolivia,BOL,2002,91.0,99.1,97.1,South America
+103,Bolivia,BOL,2003,91.0,99.47,96.67,South America
+104,Bolivia,BOL,2004,91.0,99.6,98.6,South America
+105,Bolivia,BOL,2005,91.0,99.3,98.4,South America
+106,Bolivia,BOL,2006,91.0,99.4,97.4,South America
+107,Bolivia,BOL,2007,91.0,99.8,99.1,South America
+108,Bolivia,BOL,2008,91.0,99.4,99.0,South America
+109,Bolivia,BOL,2009,91.0,99.7,99.1,South America
+110,Bolivia,BOL,2011,92.0,99.3,98.8,South America
+111,Bolivia,BOL,2012,94.0,99.5,99.2,South America
+112,Bolivia,BOL,2013,91.0,99.5,99.2,South America
+113,Bolivia,BOL,2014,91.0,99.7,99.2,South America
+114,Bolivia,BOL,2015,92.0,99.4,99.4,South America
+115,Bolivia,BOL,2016,91.0,99.5,99.3,South America
+116,Bolivia,BOL,2017,91.0,99.4,99.3,South America
+117,Bolivia,BOL,2018,91.0,99.7,99.4,South America
+118,Bolivia,BOL,2019,91.0,99.7,99.4,South America
+119,Bolivia,BOL,2020,94.0,99.6,99.5,South America
+120,Bolivia,BOL,2021,91.0,99.5,99.5,South America
+121,Bosnia and Herzegovina,BIH,1991,89.0,99.0,99.0,Europe
+122,Bosnia and Herzegovina,BIH,2000,97.0,100.0,100.0,Europe
+123,Bosnia and Herzegovina,BIH,2006,97.0,100.0,99.82,Europe
+124,Bosnia and Herzegovina,BIH,2013,97.0,100.0,100.0,Europe
+125,Botswana,BWA,1991,69.0,86.0,92.0,Africa
+126,Botswana,BWA,2003,81.0,92.0,96.0,Africa
+128,Brazil,BRA,2000,86.0,93.0,96.0,South America
+129,Brazil,BRA,2001,91.0,94.7,96.9,South America
+130,Brazil,BRA,2002,91.0,95.1,97.5,South America
+131,Brazil,BRA,2003,91.0,95.6,97.7,South America
+132,Brazil,BRA,2004,89.0,95.7,97.9,South America
+133,Brazil,BRA,2005,91.0,96.1,98.1,South America
+134,Brazil,BRA,2006,90.0,96.8,98.3,South America
+135,Brazil,BRA,2007,90.0,97.0,98.6,South America
+136,Brazil,BRA,2008,90.0,97.2,98.5,South America
+137,Brazil,BRA,2009,90.0,97.4,98.7,South America
+138,Brazil,BRA,2010,90.0,97.0,98.0,South America
+139,Brazil,BRA,2011,91.0,97.9,99.1,South America
+140,Brazil,BRA,2012,91.0,98.2,99.0,South America
+141,Brazil,BRA,2013,91.0,98.3,99.2,South America
+142,Brazil,BRA,2014,92.0,98.4,99.3,South America
+143,Brazil,BRA,2015,92.0,98.6,99.3,South America
+144,Brazil,BRA,2016,93.0,98.7,99.5,South America
+145,Brazil,BRA,2017,93.0,98.8,99.5,South America
+146,Brazil,BRA,2018,93.0,98.7,99.4,South America
+147,Brazil,BRA,2019,91.0,98.7,99.5,South America
+148,Brazil,BRA,2020,91.0,99.0,99.5,South America
+149,Brazil,BRA,2021,91.0,99.1,99.5,South America
+150,Brazil,BRA,2022,91.0,99.0,99.6,South America
+151,Brazil,BRA,2023,91.0,99.0,99.6,South America
+153,Brunei,BRN,1991,88.0,98.0,98.0,Asia
+154,Brunei,BRN,2001,93.0,99.0,99.0,Asia
+155,Brunei,BRN,2011,96.0,99.0,100.0,Asia
+156,Bulgaria,BGR,2001,98.0,98.0,98.0,Europe
+157,Bulgaria,BGR,2011,98.0,98.0,98.0,Europe
+159,Burkina Faso,BFA,1991,14.0,27.0,14.0,Africa
+160,Burkina Faso,BFA,1996,13.0,25.0,14.0,Africa
+161,Burkina Faso,BFA,2003,22.0,38.0,25.0,Africa
+162,Burkina Faso,BFA,2005,24.0,40.0,26.0,Africa
+163,Burkina Faso,BFA,2006,22.0,40.0,27.0,Africa
+164,Burkina Faso,BFA,2007,28.0,47.0,33.0,Africa
+165,Burkina Faso,BFA,2010,28.0,47.04,27.24,Africa
+166,Burkina Faso,BFA,2014,35.0,57.0,44.0,Africa
+167,Burkina Faso,BFA,2018,39.0,64.0,54.0,Africa
+168,Burkina Faso,BFA,2019,30.0,51.0,44.0,Africa
+169,Burkina Faso,BFA,2021,36.96738,66.64593,58.758,Africa
+170,Burkina Faso,BFA,2022,40.92361,65.47311,60.56925,Africa
+172,Burundi,BDI,1990,37.0,59.0,48.0,Africa
+173,Burundi,BDI,2000,59.0,77.0,70.0,Africa
+174,Burundi,BDI,2005,60.5,82.66,52.83,Africa
+175,Burundi,BDI,2008,48.0,67.0,57.0,Africa
+176,Burundi,BDI,2010,60.5,82.66,66.51,Africa
+177,Burundi,BDI,2014,62.0,85.0,75.0,Africa
+178,Burundi,BDI,2016,65.68774,86.7551,82.08605,Africa
+179,Burundi,BDI,2017,68.0,91.0,86.0,Africa
+180,Cambodia,KHM,1998,67.0,82.0,71.0,Asia
+181,Cambodia,KHM,2000,76.0,89.0,54.67,Asia
+182,Cambodia,KHM,2004,74.0,88.0,79.0,Asia
+183,Cambodia,KHM,2005,76.0,100.0,67.33,Asia
+184,Cambodia,KHM,2008,77.0,89.0,86.0,Asia
+185,Cambodia,KHM,2009,76.0,88.0,86.0,Asia
+186,Cambodia,KHM,2010,76.0,80.6,78.02,Asia
+187,Cambodia,KHM,2014,78.0,90.0,90.0,Asia
+188,Cambodia,KHM,2015,81.0,92.0,93.0,Asia
+189,Cambodia,KHM,2021,71.92725,90.30829,93.50569,Asia
+191,Cameroon,CMR,2000,68.0,88.0,78.0,Africa
+192,Cameroon,CMR,2004,71.0,81.39,67.65,Africa
+193,Cameroon,CMR,2006,71.0,87.25849,64.67,Africa
+194,Cameroon,CMR,2007,71.0,89.0,77.0,Africa
+195,Cameroon,CMR,2010,71.0,85.0,76.0,Africa
+196,Cameroon,CMR,2011,71.0,86.92,73.41,Africa
+197,Cameroon,CMR,2014,71.0,87.25849,100.0,Africa
+198,Cameroon,CMR,2018,72.54713,87.59698,76.3945,Africa
+199,Cape Verde,CPV,1990,63.0,90.0,86.0,Africa
+200,Cape Verde,CPV,2012,85.0,98.0,98.0,Africa
+201,Cape Verde,CPV,2015,87.0,98.0,99.0,Africa
+202,Cayman Islands,CYM,2007,99.0,99.0,99.0,North America
+205,Central African Republic,CAF,2000,51.0,73.0,49.0,Africa
+206,Central African Republic,CAF,2006,46.721395,68.95191,21.51,Africa
+207,Central African Republic,CAF,2010,46.721395,68.95191,27.63,Africa
+208,Central African Republic,CAF,2019,42.44279,64.90382,36.67682,Africa
+224,Central and Southern Asia (SDG),NAN,1990,48.32116,70.41392,49.24991,Unknown
+225,Central and Southern Asia (SDG),NAN,1991,49.05992,71.12513,50.83163,Unknown
+226,Central and Southern Asia (SDG),NAN,1992,50.02463,72.52291,52.2682,Unknown
+227,Central and Southern Asia (SDG),NAN,1993,50.96456,73.86445,53.6906,Unknown
+228,Central and Southern Asia (SDG),NAN,1994,51.65748,74.50486,55.22097,Unknown
+229,Central and Southern Asia (SDG),NAN,1995,52.48868,75.20815,56.90365,Unknown
+230,Central and Southern Asia (SDG),NAN,1996,53.27746,75.8941,58.44146,Unknown
+231,Central and Southern Asia (SDG),NAN,1997,54.06332,76.53233,59.79875,Unknown
+232,Central and Southern Asia (SDG),NAN,1998,58.53805,80.47533,62.4221,Unknown
+233,Central and Southern Asia (SDG),NAN,1999,59.31843,81.09931,64.21235,Unknown
+234,Central and Southern Asia (SDG),NAN,2000,60.08303,81.62344,65.90239,Unknown
+235,Central and Southern Asia (SDG),NAN,2001,60.84338,82.06134,67.50308,Unknown
+236,Central and Southern Asia (SDG),NAN,2002,61.62705,82.56851,69.10661,Unknown
+237,Central and Southern Asia (SDG),NAN,2003,62.51307,83.6186,70.32368,Unknown
+238,Central and Southern Asia (SDG),NAN,2004,63.28101,84.02438,71.84613,Unknown
+239,Central and Southern Asia (SDG),NAN,2005,63.14516,85.62037,72.0607,Unknown
+240,Central and Southern Asia (SDG),NAN,2006,63.28799,84.61482,73.06606,Unknown
+241,Central and Southern Asia (SDG),NAN,2007,64.09655,84.8928,74.62511,Unknown
+242,Central and Southern Asia (SDG),NAN,2008,65.15713,85.80285,76.26355,Unknown
+243,Central and Southern Asia (SDG),NAN,2009,65.98215,86.28822,77.79943,Unknown
+244,Central and Southern Asia (SDG),NAN,2010,68.35281,87.72251,79.15094,Unknown
+245,Central and Southern Asia (SDG),NAN,2011,68.73041,87.85644,80.23454,Unknown
+246,Central and Southern Asia (SDG),NAN,2012,68.78113,88.13688,81.02616,Unknown
+247,Central and Southern Asia (SDG),NAN,2013,69.72007,89.19475,82.70196,Unknown
+248,Central and Southern Asia (SDG),NAN,2014,70.40182,89.51995,83.84325,Unknown
+249,Central and Southern Asia (SDG),NAN,2015,71.63145,90.11613,85.22724,Unknown
+250,Central and Southern Asia (SDG),NAN,2016,72.85133,90.8607,86.58227,Unknown
+251,Central and Southern Asia (SDG),NAN,2017,73.37587,91.27249,87.15818,Unknown
+252,Central and Southern Asia (SDG),NAN,2018,73.86521,91.21208,86.94566,Unknown
+253,Central and Southern Asia (SDG),NAN,2019,73.66493,93.88992,89.33263,Unknown
+254,Central and Southern Asia (SDG),NAN,2020,74.33241,94.12073,89.98798,Unknown
+255,Central and Southern Asia (SDG),NAN,2021,75.07198,94.41743,90.64738,Unknown
+256,Central and Southern Asia (SDG),NAN,2022,75.81275,94.68063,91.34677,Unknown
+257,Central and Southern Asia (SDG),NAN,2023,76.51431,94.92773,91.97111,Unknown
+258,Chad,TCD,1993,11.0,26.0,9.0,Africa
+259,Chad,TCD,2000,26.0,56.0,23.0,Africa
+260,Chad,TCD,2004,28.0,54.0,31.0,Africa
+261,Chad,TCD,2010,26.0,54.0,16.88,Africa
+262,Chad,TCD,2016,22.0,41.0,22.0,Africa
+263,Chad,TCD,2019,30.62792,56.26247,33.32039,Africa
+265,Chile,CHL,1992,94.0,98.0,99.0,South America
+266,Chile,CHL,2000,96.0,98.9,99.3,South America
+267,Chile,CHL,2002,96.0,99.0,99.0,South America
+268,Chile,CHL,2003,96.0,98.9,99.4,South America
+269,Chile,CHL,2006,96.0,98.9,99.3,South America
+270,Chile,CHL,2009,96.0,99.2,99.5,South America
+271,Chile,CHL,2011,97.0,99.2,99.6,South America
+272,Chile,CHL,2013,96.0,99.0,99.1,South America
+273,Chile,CHL,2015,97.0,99.3,99.4,South America
+274,Chile,CHL,2017,96.0,99.0,99.0,South America
+275,Chile,CHL,2022,96.0,99.1,99.5,South America
+277,China,CHN,1990,78.0,97.0,91.0,Asia
+278,China,CHN,2000,91.0,99.0,99.0,Asia
+279,China,CHN,2010,95.0,100.0,100.0,Asia
+280,China,CHN,2020,97.0,100.0,100.0,Asia
+281,Colombia,COL,1993,91.0,95.0,96.0,South America
+282,Colombia,COL,1996,91.0,96.0,98.0,South America
+283,Colombia,COL,2000,93.0,97.8,100.0,South America
+284,Colombia,COL,2002,93.0,96.9,98.0,South America
+285,Colombia,COL,2003,93.0,96.7,98.3,South America
+286,Colombia,COL,2004,93.0,97.5,98.4,South America
+287,Colombia,COL,2005,93.0,97.6,98.4,South America
+288,Colombia,COL,2006,92.0,98.0,98.0,South America
+289,Colombia,COL,2007,93.0,97.0,98.0,South America
+290,Colombia,COL,2008,93.0,97.5,98.4,South America
+291,Colombia,COL,2009,93.0,97.4,98.4,South America
+292,Colombia,COL,2010,93.0,97.8,98.6,South America
+293,Colombia,COL,2011,94.0,97.8,98.8,South America
+294,Colombia,COL,2012,93.0,97.8,98.7,South America
+295,Colombia,COL,2013,93.0,97.8,98.8,South America
+296,Colombia,COL,2014,94.0,98.1,98.9,South America
+297,Colombia,COL,2015,94.0,98.2,98.9,South America
+298,Colombia,COL,2016,95.0,98.3,99.0,South America
+299,Colombia,COL,2017,93.0,98.3,99.0,South America
+300,Colombia,COL,2018,95.0,98.7,99.1,South America
+301,Colombia,COL,2019,95.0,98.5,99.2,South America
+302,Colombia,COL,2020,96.0,98.7,99.3,South America
+303,Colombia,COL,2021,93.0,98.8,99.4,South America
+304,Colombia,COL,2022,93.0,98.6,99.2,South America
+305,Colombia,COL,2023,93.0,98.7,99.2,South America
+307,Comoros,COM,2000,68.0,84.0,78.0,Africa
+308,Comoros,COM,2012,68.0,85.0,78.59,Africa
+310,Congo,COG,2005,76.0,88.0,71.0,Africa
+312,Costa Rica,CRI,2000,95.0,97.0,98.0,North America
+313,Costa Rica,CRI,2011,97.0,99.0,99.0,North America
+314,Costa Rica,CRI,2018,96.0,74.78,99.63372,North America
+316,Cote d'Ivoire,CIV,1998,36.0,54.0,40.0,Africa
+317,Cote d'Ivoire,CIV,2000,49.0,71.0,52.0,Africa
+318,Cote d'Ivoire,CIV,2006,49.50032,71.494115,38.57,Africa
+319,Cote d'Ivoire,CIV,2014,44.0,59.0,47.0,Africa
+320,Cote d'Ivoire,CIV,2016,50.03968,71.98823,54.73764,Africa
+321,Cote d'Ivoire,CIV,2019,90.0,93.0,76.0,Africa
+322,Cote d'Ivoire,CIV,2021,50.00064,76.16145,58.31827,Africa
+323,Croatia,HRV,1991,97.0,100.0,100.0,Europe
+324,Croatia,HRV,2001,98.0,100.0,100.0,Europe
+326,Cuba,CUB,2002,100.0,100.0,100.0,North America
+327,Cuba,CUB,2012,100.0,100.0,100.0,North America
+328,Cuba,CUB,2019,97.65491,99.53119,99.70794,North America
+329,Cyprus,CYP,1992,94.0,100.0,100.0,Europe
+330,Cyprus,CYP,2001,97.0,100.0,100.0,Europe
+331,Cyprus,CYP,2011,99.0,100.0,100.0,Europe
+332,Democratic Republic of Congo,COD,2001,67.0,78.0,63.0,Africa
+333,Democratic Republic of Congo,COD,2007,74.276515,87.36,62.97,Africa
+334,Democratic Republic of Congo,COD,2010,74.276515,90.90877,64.32,Africa
+335,Democratic Republic of Congo,COD,2012,75.0,91.0,77.0,Africa
+336,Democratic Republic of Congo,COD,2013,74.276515,92.56,76.58,Africa
+337,Democratic Republic of Congo,COD,2016,77.0,91.0,80.0,Africa
+338,Democratic Republic of Congo,COD,2018,73.55303,90.81754,77.53746,Africa
+341,Dominican Republic,DOM,2000,90.0,93.2,96.5,North America
+342,Dominican Republic,DOM,2001,90.0,94.3,96.6,North America
+343,Dominican Republic,DOM,2002,87.0,93.8,96.5,North America
+344,Dominican Republic,DOM,2003,90.0,94.7,96.9,North America
+345,Dominican Republic,DOM,2004,90.0,95.2,96.7,North America
+346,Dominican Republic,DOM,2005,90.0,96.2,97.3,North America
+347,Dominican Republic,DOM,2006,90.0,95.3,97.9,North America
+348,Dominican Republic,DOM,2007,88.0,97.2,97.8,North America
+349,Dominican Republic,DOM,2008,90.0,95.6,97.4,North America
+350,Dominican Republic,DOM,2009,90.0,96.2,98.4,North America
+351,Dominican Republic,DOM,2010,90.0,96.2,97.9,North America
+352,Dominican Republic,DOM,2011,90.0,96.5,98.6,North America
+353,Dominican Republic,DOM,2012,90.0,96.7,98.0,North America
+354,Dominican Republic,DOM,2013,91.0,97.6,98.3,North America
+355,Dominican Republic,DOM,2014,92.0,98.0,98.2,North America
+356,Dominican Republic,DOM,2015,92.0,98.1,98.1,North America
+357,Dominican Republic,DOM,2016,94.0,98.1,98.8,North America
+358,Dominican Republic,DOM,2017,90.0,97.8,98.4,North America
+359,Dominican Republic,DOM,2018,90.0,98.0,99.1,North America
+360,Dominican Republic,DOM,2019,90.0,98.3,99.1,North America
+361,Dominican Republic,DOM,2020,90.0,98.6,99.1,North America
+362,Dominican Republic,DOM,2021,90.0,98.7,99.0,North America
+363,Dominican Republic,DOM,2022,90.0,98.1,98.9,North America
+364,Dominican Republic,DOM,2023,90.0,98.3,98.8,North America
+379,East Asia and Pacific (WB),WB_EAP,1990,81.17076,96.40288,92.07513,Unknown
+380,East Asia and Pacific (WB),WB_EAP,1991,81.71117,96.42215,92.39921,Unknown
+381,East Asia and Pacific (WB),WB_EAP,1992,82.22357,96.44241,92.70293,Unknown
+382,East Asia and Pacific (WB),WB_EAP,1993,82.68984,96.4574,92.95647,Unknown
+383,East Asia and Pacific (WB),WB_EAP,1994,83.24469,96.56721,93.35312,Unknown
+384,East Asia and Pacific (WB),WB_EAP,1995,83.8043,96.69341,93.7574,Unknown
+385,East Asia and Pacific (WB),WB_EAP,1996,84.29005,96.79782,94.08663,Unknown
+386,East Asia and Pacific (WB),WB_EAP,1997,89.27749,98.02458,96.96976,Unknown
+387,East Asia and Pacific (WB),WB_EAP,1998,89.64291,98.0536,97.10172,Unknown
+388,East Asia and Pacific (WB),WB_EAP,1999,89.96028,98.07207,97.24602,Unknown
+389,East Asia and Pacific (WB),WB_EAP,2000,90.32185,98.10066,97.24828,Unknown
+390,East Asia and Pacific (WB),WB_EAP,2001,90.63564,98.10212,97.37758,Unknown
+391,East Asia and Pacific (WB),WB_EAP,2002,90.98982,98.14776,97.50698,Unknown
+392,East Asia and Pacific (WB),WB_EAP,2003,91.36144,98.21947,97.72554,Unknown
+393,East Asia and Pacific (WB),WB_EAP,2004,91.69448,98.30039,97.84924,Unknown
+394,East Asia and Pacific (WB),WB_EAP,2005,92.02961,98.35316,97.97492,Unknown
+395,East Asia and Pacific (WB),WB_EAP,2006,92.37919,98.18339,97.8041,Unknown
+396,East Asia and Pacific (WB),WB_EAP,2007,93.5125,98.50984,98.20255,Unknown
+397,East Asia and Pacific (WB),WB_EAP,2008,93.81618,98.81036,98.61238,Unknown
+398,East Asia and Pacific (WB),WB_EAP,2009,94.08518,98.74872,98.60713,Unknown
+399,East Asia and Pacific (WB),WB_EAP,2010,94.20017,98.69274,98.5755,Unknown
+400,East Asia and Pacific (WB),WB_EAP,2011,93.8646,98.28942,98.15948,Unknown
+401,East Asia and Pacific (WB),WB_EAP,2012,94.09502,98.32583,98.21486,Unknown
+402,East Asia and Pacific (WB),WB_EAP,2013,94.20693,98.33456,98.28557,Unknown
+403,East Asia and Pacific (WB),WB_EAP,2014,94.71124,98.53776,98.5517,Unknown
+404,East Asia and Pacific (WB),WB_EAP,2015,94.92792,98.60747,98.5754,Unknown
+405,East Asia and Pacific (WB),WB_EAP,2016,95.13196,98.6197,98.60907,Unknown
+406,East Asia and Pacific (WB),WB_EAP,2017,95.32305,98.61173,98.6212,Unknown
+407,East Asia and Pacific (WB),WB_EAP,2018,95.36943,98.50946,98.59121,Unknown
+408,East Asia and Pacific (WB),WB_EAP,2019,95.80688,98.83422,98.96828,Unknown
+409,East Asia and Pacific (WB),WB_EAP,2020,96.0287,98.93899,99.04304,Unknown
+410,East Asia and Pacific (WB),WB_EAP,2021,96.16493,98.96167,99.0817,Unknown
+411,East Asia and Pacific (WB),WB_EAP,2022,96.30093,98.98314,99.13032,Unknown
+412,East Asia and Pacific (WB),WB_EAP,2023,96.43049,99.0027,99.16245,Unknown
+413,East Timor,TLS,2001,38.0,87.25,83.71,Asia
+414,East Timor,TLS,2007,51.0,87.25,83.71,Asia
+415,East Timor,TLS,2009,54.5,87.25,83.71,Asia
+416,East Timor,TLS,2010,58.0,80.0,79.0,Asia
+417,East Timor,TLS,2016,65.77913,89.55101,88.72531,Asia
+432,Eastern and South-Eastern Asia (SDG),NAN,1990,81.18364,96.50264,92.16502,Unknown
+433,Eastern and South-Eastern Asia (SDG),NAN,1991,81.73081,96.52341,92.49314,Unknown
+434,Eastern and South-Eastern Asia (SDG),NAN,1992,82.24957,96.54519,92.80164,Unknown
+435,Eastern and South-Eastern Asia (SDG),NAN,1993,82.72173,96.56196,93.06,Unknown
+436,Eastern and South-Eastern Asia (SDG),NAN,1994,83.28386,96.6759,93.46461,Unknown
+437,Eastern and South-Eastern Asia (SDG),NAN,1995,83.85079,96.80654,93.87752,Unknown
+438,Eastern and South-Eastern Asia (SDG),NAN,1996,84.34014,96.91575,94.21008,Unknown
+439,Eastern and South-Eastern Asia (SDG),NAN,1997,89.39987,98.16245,97.13049,Unknown
+440,Eastern and South-Eastern Asia (SDG),NAN,1998,89.76716,98.19519,97.26268,Unknown
+441,Eastern and South-Eastern Asia (SDG),NAN,1999,90.08641,98.22033,97.41061,Unknown
+442,Eastern and South-Eastern Asia (SDG),NAN,2000,90.45192,98.25711,97.41581,Unknown
+443,Eastern and South-Eastern Asia (SDG),NAN,2001,90.76801,98.26271,97.5457,Unknown
+444,Eastern and South-Eastern Asia (SDG),NAN,2002,91.12475,98.31304,97.67487,Unknown
+445,Eastern and South-Eastern Asia (SDG),NAN,2003,91.49954,98.38914,97.89353,Unknown
+446,Eastern and South-Eastern Asia (SDG),NAN,2004,91.83497,98.47451,98.01609,Unknown
+447,Eastern and South-Eastern Asia (SDG),NAN,2005,92.17309,98.53169,98.14126,Unknown
+448,Eastern and South-Eastern Asia (SDG),NAN,2006,92.52596,98.36356,97.96613,Unknown
+449,Eastern and South-Eastern Asia (SDG),NAN,2007,93.67552,98.70143,98.37064,Unknown
+450,Eastern and South-Eastern Asia (SDG),NAN,2008,93.98298,99.01506,98.78818,Unknown
+451,Eastern and South-Eastern Asia (SDG),NAN,2009,94.25554,98.95905,98.78162,Unknown
+452,Eastern and South-Eastern Asia (SDG),NAN,2010,94.37094,98.90729,98.74636,Unknown
+453,Eastern and South-Eastern Asia (SDG),NAN,2011,94.03088,98.50358,98.32828,Unknown
+454,Eastern and South-Eastern Asia (SDG),NAN,2012,94.26621,98.54806,98.39026,Unknown
+455,Eastern and South-Eastern Asia (SDG),NAN,2013,94.38122,98.566,98.46905,Unknown
+456,Eastern and South-Eastern Asia (SDG),NAN,2014,94.89836,98.78386,98.74792,Unknown
+457,Eastern and South-Eastern Asia (SDG),NAN,2015,95.12345,98.86771,98.78167,Unknown
+458,Eastern and South-Eastern Asia (SDG),NAN,2016,95.33295,98.89226,98.82578,Unknown
+459,Eastern and South-Eastern Asia (SDG),NAN,2017,95.52963,98.89327,98.84568,Unknown
+460,Eastern and South-Eastern Asia (SDG),NAN,2018,95.57909,98.79708,98.82176,Unknown
+461,Eastern and South-Eastern Asia (SDG),NAN,2019,96.02655,99.1361,99.213,Unknown
+462,Eastern and South-Eastern Asia (SDG),NAN,2020,96.25462,99.24863,99.2941,Unknown
+463,Eastern and South-Eastern Asia (SDG),NAN,2021,96.39394,99.2751,99.33651,Unknown
+464,Eastern and South-Eastern Asia (SDG),NAN,2022,96.53545,99.30309,99.39149,Unknown
+465,Eastern and South-Eastern Asia (SDG),NAN,2023,96.6705,99.32656,99.42854,Unknown
+467,Ecuador,ECU,1990,88.0,97.0,96.0,South America
+468,Ecuador,ECU,2001,91.0,97.6,97.3,South America
+469,Ecuador,ECU,2003,92.5,96.5,97.4,South America
+470,Ecuador,ECU,2005,92.5,98.3,98.2,South America
+471,Ecuador,ECU,2006,92.5,98.3,98.1,South America
+472,Ecuador,ECU,2007,92.0,98.2,98.6,South America
+473,Ecuador,ECU,2008,92.0,98.4,98.5,South America
+474,Ecuador,ECU,2009,92.0,98.7,98.9,South America
+475,Ecuador,ECU,2010,92.0,98.5,98.9,South America
+476,Ecuador,ECU,2011,92.0,98.6,98.8,South America
+477,Ecuador,ECU,2012,92.0,98.8,98.9,South America
+478,Ecuador,ECU,2013,93.0,98.6,98.6,South America
+479,Ecuador,ECU,2014,94.0,99.0,99.2,South America
+480,Ecuador,ECU,2015,94.0,99.3,98.9,South America
+481,Ecuador,ECU,2016,94.0,99.0,99.1,South America
+482,Ecuador,ECU,2017,93.0,99.1,99.4,South America
+483,Ecuador,ECU,2018,92.5,98.9,99.1,South America
+484,Ecuador,ECU,2019,92.5,98.2,98.8,South America
+485,Ecuador,ECU,2020,94.0,98.5,99.1,South America
+486,Ecuador,ECU,2021,94.0,99.0,99.2,South America
+487,Ecuador,ECU,2022,94.0,99.0,99.2,South America
+488,Ecuador,ECU,2023,92.5,99.0,99.3,South America
+491,Egypt,EGY,1996,56.0,79.0,67.0,Africa
+492,Egypt,EGY,2000,71.0,90.5,77.19,Africa
+493,Egypt,EGY,2005,67.0,90.0,79.0,Africa
+494,Egypt,EGY,2006,66.0,88.0,82.0,Africa
+495,Egypt,EGY,2010,72.0,91.0,84.0,Africa
+496,Egypt,EGY,2012,74.0,92.0,86.0,Africa
+497,Egypt,EGY,2013,72.0,94.0,90.0,Africa
+498,Egypt,EGY,2014,71.0,90.5,94.08,Africa
+499,Egypt,EGY,2017,71.0,89.0,87.0,Africa
+500,Egypt,EGY,2022,71.0,95.51,94.82,Africa
+501,El Salvador,SLV,1992,74.0,85.0,85.0,North America
+502,El Salvador,SLV,2000,87.0,92.2,92.6,North America
+503,El Salvador,SLV,2001,87.0,93.5,93.6,North America
+504,El Salvador,SLV,2002,87.0,92.9,93.6,North America
+505,El Salvador,SLV,2003,87.0,93.3,93.4,North America
+506,El Salvador,SLV,2004,87.0,93.7,94.0,North America
+507,El Salvador,SLV,2005,87.0,94.9,94.9,North America
+508,El Salvador,SLV,2006,84.0,94.4,95.5,North America
+509,El Salvador,SLV,2007,82.0,95.2,95.8,North America
+510,El Salvador,SLV,2008,84.0,95.0,96.0,North America
+511,El Salvador,SLV,2009,84.0,95.1,96.1,North America
+512,El Salvador,SLV,2010,84.0,95.7,96.4,North America
+513,El Salvador,SLV,2011,85.0,96.0,97.0,North America
+514,El Salvador,SLV,2012,87.0,96.7,97.6,North America
+515,El Salvador,SLV,2013,87.0,96.9,97.5,North America
+516,El Salvador,SLV,2014,87.0,97.3,98.2,North America
+517,El Salvador,SLV,2015,88.0,97.5,98.4,North America
+518,El Salvador,SLV,2016,88.0,97.7,98.3,North America
+519,El Salvador,SLV,2017,88.0,97.8,98.1,North America
+520,El Salvador,SLV,2018,89.0,97.7,98.2,North America
+521,El Salvador,SLV,2019,89.0,98.0,98.7,North America
+522,El Salvador,SLV,2020,90.0,98.3,98.7,North America
+523,El Salvador,SLV,2021,87.0,97.8,98.3,North America
+524,El Salvador,SLV,2022,87.0,98.0,98.6,North America
+525,El Salvador,SLV,2023,90.0,97.6,98.5,North America
+526,Equatorial Guinea,GNQ,2000,88.0,98.0,97.0,Africa
+527,Eritrea,ERI,2002,53.0,86.0,69.0,Africa
+528,Eritrea,ERI,2008,65.0,91.0,83.0,Africa
+530,Estonia,EST,2000,100.0,100.0,100.0,Europe
+531,Estonia,EST,2011,100.0,100.0,100.0,Europe
+534,Eswatini,SWZ,2000,82.0,91.0,93.0,Africa
+535,Eswatini,SWZ,2006,86.37351000000001,88.81,93.58,Africa
+536,Eswatini,SWZ,2010,86.37351000000001,91.0,96.32,Africa
+537,Eswatini,SWZ,2014,86.37351000000001,91.0,100.0,Africa
+538,Eswatini,SWZ,2022,90.74702,98.55315,98.77755,Africa
+539,Ethiopia,ETH,1994,27.0,39.0,28.0,Africa
+540,Ethiopia,ETH,2000,37.5,49.47,27.02,Africa
+541,Ethiopia,ETH,2004,36.0,62.0,39.0,Africa
+542,Ethiopia,ETH,2005,37.5,60.07,34.06,Africa
+543,Ethiopia,ETH,2007,39.0,63.0,47.0,Africa
+544,Ethiopia,ETH,2011,37.5,65.08,43.65,Africa
+545,Ethiopia,ETH,2016,47.49159,79.13417,64.5676,Africa
+546,Ethiopia,ETH,2019,37.5,62.0,70.29423,Africa
+547,Europe and Central Asia (WB),WB_ECA,1990,97.602005,99.29788,98.59226,Unknown
+548,Europe and Central Asia (WB),WB_ECA,1991,97.602005,99.30632,98.63546,Unknown
+549,Europe and Central Asia (WB),WB_ECA,1992,97.602005,99.14109,98.60188,Unknown
+550,Europe and Central Asia (WB),WB_ECA,1993,97.602005,99.14551,98.64055,Unknown
+551,Europe and Central Asia (WB),WB_ECA,1994,95.93806,99.15435,98.69671,Unknown
+552,Europe and Central Asia (WB),WB_ECA,1995,96.06758,99.15745,98.73289,Unknown
+553,Europe and Central Asia (WB),WB_ECA,1996,96.22135,99.16376,98.77194,Unknown
+554,Europe and Central Asia (WB),WB_ECA,1997,96.3414,99.16921,98.8102,Unknown
+555,Europe and Central Asia (WB),WB_ECA,1998,96.48624,99.14203,98.83175,Unknown
+556,Europe and Central Asia (WB),WB_ECA,1999,96.59245,99.12084,98.84616,Unknown
+557,Europe and Central Asia (WB),WB_ECA,2000,96.65252,99.27405,98.82764,Unknown
+558,Europe and Central Asia (WB),WB_ECA,2001,96.7528,99.28998,98.86257,Unknown
+559,Europe and Central Asia (WB),WB_ECA,2002,96.91116,99.34685,98.91292,Unknown
+560,Europe and Central Asia (WB),WB_ECA,2003,97.00517,99.34642,98.93462,Unknown
+561,Europe and Central Asia (WB),WB_ECA,2004,97.09123,99.32986,98.9432,Unknown
+562,Europe and Central Asia (WB),WB_ECA,2005,97.21017,99.37011,99.01076,Unknown
+563,Europe and Central Asia (WB),WB_ECA,2006,97.27016,99.38467,99.02952,Unknown
+564,Europe and Central Asia (WB),WB_ECA,2007,97.35178,99.40214,99.0562,Unknown
+565,Europe and Central Asia (WB),WB_ECA,2008,97.47324,99.41971,99.08809,Unknown
+566,Europe and Central Asia (WB),WB_ECA,2009,97.73077,99.5298,99.31396,Unknown
+567,Europe and Central Asia (WB),WB_ECA,2010,97.89465,99.559,99.38538,Unknown
+568,Europe and Central Asia (WB),WB_ECA,2011,98.03516,99.59864,99.46198,Unknown
+569,Europe and Central Asia (WB),WB_ECA,2012,98.13266,99.62316,99.51233,Unknown
+570,Europe and Central Asia (WB),WB_ECA,2013,98.19623,99.64314,99.5471,Unknown
+571,Europe and Central Asia (WB),WB_ECA,2014,98.23871,99.66125,99.57678,Unknown
+572,Europe and Central Asia (WB),WB_ECA,2015,98.28185,99.66372,99.6026,Unknown
+573,Europe and Central Asia (WB),WB_ECA,2016,98.33891,99.67653,99.6327,Unknown
+574,Europe and Central Asia (WB),WB_ECA,2017,98.41798,99.68803,99.67333,Unknown
+575,Europe and Central Asia (WB),WB_ECA,2018,98.50179,99.73709,99.71808,Unknown
+576,Europe and Central Asia (WB),WB_ECA,2019,98.56401,99.74954,99.74016,Unknown
+577,Europe and Central Asia (WB),WB_ECA,2020,98.60383,99.73968,99.75049,Unknown
+578,Europe and Central Asia (WB),WB_ECA,2021,98.64628,99.75074,99.75854,Unknown
+579,Europe and Central Asia (WB),WB_ECA,2022,98.66442,99.75511,99.76337,Unknown
+580,Europe and Central Asia (WB),WB_ECA,2023,98.68871,99.75977,99.76482,Unknown
+581,Europe and Northern America (SDG),NAN,2002,98.61607,99.47237,99.50273,Unknown
+582,Europe and Northern America (SDG),NAN,2003,97.8978,99.48047,99.5103,Unknown
+583,Europe and Northern America (SDG),NAN,2004,97.95613,99.4866,99.51708,Unknown
+584,Europe and Northern America (SDG),NAN,2005,98.00925,99.49365,99.51734,Unknown
+585,Europe and Northern America (SDG),NAN,2006,98.077,99.50642,99.51924,Unknown
+586,Europe and Northern America (SDG),NAN,2007,98.61607,99.5034,99.52847,Unknown
+587,Europe and Northern America (SDG),NAN,2018,98.61607,99.66694,99.63965,Unknown
+588,Europe and Northern America (SDG),NAN,2019,98.64308,99.67549,99.64386,Unknown
+589,Europe and Northern America (SDG),NAN,2020,98.66912,99.66568,99.64667,Unknown
+590,Europe and Northern America (SDG),NAN,2021,98.69566,99.67509,99.64984,Unknown
+591,Europe and Northern America (SDG),NAN,2022,98.70273,99.67989,99.65033,Unknown
+594,Gabon,GAB,1993,72.0,94.0,92.0,Africa
+595,Gabon,GAB,2012,80.42917,94.88,93.77,Africa
+596,Gabon,GAB,2021,88.85834,94.95532,93.04062,Africa
+597,Gambia,GMB,2000,37.0,64.0,41.0,Africa
+598,Gambia,GMB,2006,51.3187,72.01779,48.15,Africa
+599,Gambia,GMB,2013,51.3187,78.39,65.85,Africa
+600,Gambia,GMB,2015,51.0,71.0,64.0,Africa
+601,Gambia,GMB,2018,53.1602,74.97817,67.01137,Africa
+602,Gambia,GMB,2021,51.6374,72.01779,62.55218,Africa
+603,Georgia,GEO,2002,100.0,100.0,100.0,Asia
+604,Georgia,GEO,2005,99.82683,100.0,99.9,Asia
+605,Georgia,GEO,2014,100.0,100.0,100.0,Asia
+606,Georgia,GEO,2017,99.0,100.0,99.0,Asia
+607,Georgia,GEO,2018,99.65366,99.9046,99.94143,Asia
+608,Georgia,GEO,2022,100.0,100.0,100.0,Asia
+609,Georgia,GEO,2023,99.55547,98.88482,99.8423,Asia
+610,Ghana,GHA,2000,58.0,76.0,65.0,Africa
+611,Ghana,GHA,2003,67.746195,84.77,73.05,Africa
+612,Ghana,GHA,2006,67.746195,88.885145,76.92,Africa
+613,Ghana,GHA,2010,71.0,88.0,83.0,Africa
+614,Ghana,GHA,2011,67.746195,88.885145,84.6,Africa
+615,Ghana,GHA,2014,67.746195,91.17,83.65,Africa
+616,Ghana,GHA,2017,64.49239,89.77029,85.2477,Africa
+617,Ghana,GHA,2021,76.48568,91.73803,91.30476,Africa
+619,Greece,GRC,1991,93.0,99.0,99.0,Europe
+620,Greece,GRC,2001,96.0,99.0,99.0,Europe
+621,Greece,GRC,2009,94.0,100.0,99.0,Europe
+625,Guam,GUM,1990,99.0,100.0,100.0,Oceania
+626,Guatemala,GTM,1994,64.0,82.0,71.0,North America
+627,Guatemala,GTM,2000,79.097545,87.7,76.3,North America
+628,Guatemala,GTM,2002,69.0,86.0,78.0,North America
+629,Guatemala,GTM,2006,79.097545,91.4,84.8,North America
+630,Guatemala,GTM,2012,78.0,95.0,92.0,North America
+631,Guatemala,GTM,2013,77.0,94.0,90.0,North America
+632,Guatemala,GTM,2014,81.0,94.9,91.9,North America
+633,Guatemala,GTM,2015,80.19509,96.67467,93.61574,North America
+634,Guatemala,GTM,2018,81.0,95.0,94.0,North America
+635,Guatemala,GTM,2022,83.03117,95.85535,94.21057,North America
+636,Guatemala,GTM,2023,79.097545,97.3,96.7,North America
+637,Guinea,GIN,1996,21.0,44.0,13.0,Africa
+638,Guinea,GIN,2003,30.0,59.0,34.0,Africa
+639,Guinea,GIN,2005,30.0,64.19,24.12,Africa
+640,Guinea,GIN,2010,25.0,38.0,22.0,Africa
+641,Guinea,GIN,2012,30.0,71.69,37.24,Africa
+642,Guinea,GIN,2014,32.0,57.0,37.0,Africa
+643,Guinea,GIN,2016,30.0,59.0,46.62764,Africa
+644,Guinea,GIN,2018,40.0,70.0,43.0,Africa
+646,Guinea-Bissau,GNB,2000,41.0,75.0,46.0,Africa
+647,Guinea-Bissau,GNB,2006,54.88232,81.83359,35.78,Africa
+648,Guinea-Bissau,GNB,2014,54.88232,81.83359,100.0,Africa
+649,Guinea-Bissau,GNB,2019,54.88232,81.83359,68.58931,Africa
+650,Guinea-Bissau,GNB,2022,63.93413,86.19711,78.26567,Africa
+651,Guyana,GUY,2006,85.63835,97.48754,100.0,South America
+652,Guyana,GUY,2009,85.63835,95.71,95.91,South America
+653,Guyana,GUY,2014,85.63835,97.48754,100.0,South America
+654,Guyana,GUY,2020,85.63835,99.26508,99.02955,South America
+656,Haiti,HTI,2003,59.0,83.0,81.0,North America
+657,Haiti,HTI,2012,63.50493,86.55,84.3,North America
+658,Haiti,HTI,2017,68.00986,88.38471,89.32992,North America
+663,Honduras,HND,2001,80.0,89.7,92.7,North America
+664,Honduras,HND,2004,85.0,90.2,91.5,North America
+665,Honduras,HND,2005,85.0,89.9,93.6,North America
+666,Honduras,HND,2007,84.0,93.0,95.0,North America
+667,Honduras,HND,2009,85.0,92.6,95.2,North America
+668,Honduras,HND,2010,85.0,94.4,95.9,North America
+669,Honduras,HND,2011,85.0,94.9,96.9,North America
+670,Honduras,HND,2012,85.0,94.0,96.0,North America
+671,Honduras,HND,2013,85.0,93.9,96.3,North America
+672,Honduras,HND,2014,87.0,95.0,96.3,North America
+673,Honduras,HND,2015,88.0,95.0,97.0,North America
+674,Honduras,HND,2016,89.0,94.9,97.2,North America
+675,Honduras,HND,2018,87.0,94.9,98.2,North America
+676,Honduras,HND,2019,89.0,94.8,97.3,North America
+677,Honduras,HND,2023,85.0,94.6,96.5,North America
+680,India,IND,1991,48.0,74.0,49.0,Asia
+681,India,IND,2001,61.0,84.0,68.0,Asia
+682,India,IND,2006,63.0,88.0,74.0,Asia
+683,India,IND,2011,69.0,90.0,82.0,Asia
+684,India,IND,2016,66.0,93.55494,86.73757,Asia
+685,India,IND,2020,66.0,99.07,90.95,Asia
+686,India,IND,2022,76.0,97.0,96.0,Asia
+687,India,IND,2023,82.0,98.0,96.0,Asia
+689,Indonesia,IDN,1990,82.0,97.0,95.0,Asia
+690,Indonesia,IDN,2004,90.0,99.0,99.0,Asia
+691,Indonesia,IDN,2006,92.0,97.0,96.0,Asia
+692,Indonesia,IDN,2008,92.0,100.0,99.0,Asia
+693,Indonesia,IDN,2009,93.0,100.0,99.0,Asia
+694,Indonesia,IDN,2011,93.0,99.0,99.0,Asia
+695,Indonesia,IDN,2014,95.0,100.0,100.0,Asia
+696,Indonesia,IDN,2015,95.0,100.0,100.0,Asia
+697,Indonesia,IDN,2016,95.0,100.0,100.0,Asia
+698,Indonesia,IDN,2017,93.0,99.93,99.29,Asia
+699,Indonesia,IDN,2018,96.0,100.0,100.0,Asia
+700,Indonesia,IDN,2020,96.0,100.0,100.0,Asia
+701,Indonesia,IDN,2022,93.0,92.91,94.72,Asia
+704,Iran,IRN,1991,66.0,92.0,81.0,Asia
+705,Iran,IRN,1996,73.0,96.0,91.0,Asia
+706,Iran,IRN,2002,77.0,98.0,97.0,Asia
+707,Iran,IRN,2005,82.0,98.0,97.0,Asia
+708,Iran,IRN,2006,82.0,97.0,96.0,Asia
+709,Iran,IRN,2008,83.0,98.0,97.0,Asia
+710,Iran,IRN,2012,84.0,98.0,98.0,Asia
+711,Iran,IRN,2013,85.0,98.0,97.0,Asia
+712,Iran,IRN,2014,85.0,98.0,98.0,Asia
+713,Iran,IRN,2016,86.0,98.0,98.0,Asia
+714,Iraq,IRQ,2000,74.0,89.0,80.0,Asia
+715,Iraq,IRQ,2006,82.0,92.0,72.85,Asia
+716,Iraq,IRQ,2011,82.0,92.0,71.93,Asia
+717,Iraq,IRQ,2012,77.0,87.0,79.0,Asia
+718,Iraq,IRQ,2014,82.0,92.0,86.0,Asia
+719,Iraq,IRQ,2016,83.0,93.0,88.0,Asia
+720,Iraq,IRQ,2017,86.0,95.0,92.0,Asia
+721,Iraq,IRQ,2018,82.0,92.0,87.38115,Asia
+724,Italy,ITA,2001,98.0,100.0,100.0,Europe
+725,Italy,ITA,2011,99.0,100.0,100.0,Europe
+726,Italy,ITA,2019,99.0,100.0,100.0,Europe
+727,Jamaica,JAM,1999,80.0,87.0,96.0,North America
+728,Jamaica,JAM,2005,80.0,87.61500000000001,99.77,North America
+729,Jamaica,JAM,2011,80.0,87.61500000000001,99.72,North America
+730,Jamaica,JAM,2022,80.0,88.23,99.29619,North America
+732,Jordan,JOR,2003,90.0,99.0,99.0,Asia
+733,Jordan,JOR,2005,91.0,99.0,99.0,Asia
+734,Jordan,JOR,2007,92.0,99.0,99.0,Asia
+735,Jordan,JOR,2010,93.0,99.0,99.0,Asia
+736,Jordan,JOR,2011,96.0,99.0,99.0,Asia
+737,Jordan,JOR,2012,98.0,99.0,99.0,Asia
+738,Jordan,JOR,2018,95.43145,97.42178,95.90284,Asia
+739,Jordan,JOR,2023,95.0,99.0,99.0,Asia
+741,Kazakhstan,KAZ,1999,100.0,100.0,100.0,Asia
+742,Kazakhstan,KAZ,2006,100.0,100.0,100.0,Asia
+743,Kazakhstan,KAZ,2009,100.0,100.0,100.0,Asia
+744,Kazakhstan,KAZ,2015,100.0,100.0,100.0,Asia
+745,Kenya,KEN,2000,82.0,93.0,92.0,Africa
+746,Kenya,KEN,2014,82.0,94.02,92.31,Africa
+747,Kenya,KEN,2022,82.0,96.14752,95.28072,Africa
+748,Kiribati,KIR,2018,97.95971,95.83073,98.50159,Oceania
+752,Kuwait,KWT,1995,78.0,94.0,90.0,Asia
+753,Kuwait,KWT,2005,93.0,100.0,100.0,Asia
+754,Kuwait,KWT,2006,93.0,99.0,98.0,Asia
+755,Kuwait,KWT,2007,94.0,98.0,99.0,Asia
+756,Kuwait,KWT,2008,94.0,99.0,99.0,Asia
+757,Kuwait,KWT,2010,94.0,99.0,99.0,Asia
+758,Kuwait,KWT,2012,96.0,99.0,99.0,Asia
+759,Kuwait,KWT,2013,96.0,99.0,99.0,Asia
+760,Kuwait,KWT,2015,96.0,99.0,99.0,Asia
+761,Kuwait,KWT,2017,96.0,99.0,99.0,Asia
+762,Kuwait,KWT,2018,96.0,99.0,100.0,Asia
+763,Kuwait,KWT,2020,96.0,99.0,100.0,Asia
+764,Kyrgyzstan,KGZ,1999,99.0,100.0,100.0,Asia
+765,Kyrgyzstan,KGZ,2009,99.0,100.0,100.0,Asia
+766,Kyrgyzstan,KGZ,2014,99.0,100.0,99.79,Asia
+767,Laos,LAO,1995,60.0,79.0,64.0,Asia
+768,Laos,LAO,2000,70.0,88.0,74.0,Asia
+769,Laos,LAO,2001,69.0,83.0,75.0,Asia
+770,Laos,LAO,2005,73.0,89.0,79.0,Asia
+771,Laos,LAO,2006,70.0,88.5,67.08,Asia
+772,Laos,LAO,2015,85.0,94.0,91.0,Asia
+773,Laos,LAO,2017,70.0,91.20028,84.4665,Asia
+790,Latin America and Caribbean (WB),WB_LAC,1990,84.46787,89.62017,92.22177,Unknown
+791,Latin America and Caribbean (WB),WB_LAC,1991,85.06639,90.36628,92.7117,Unknown
+792,Latin America and Caribbean (WB),WB_LAC,1992,85.66554,91.10965,93.19154,Unknown
+793,Latin America and Caribbean (WB),WB_LAC,1993,86.25491,91.85488,93.63161,Unknown
+794,Latin America and Caribbean (WB),WB_LAC,1994,86.83326,92.59584,94.06351,Unknown
+795,Latin America and Caribbean (WB),WB_LAC,1995,87.40622,93.34082,94.48672,Unknown
+796,Latin America and Caribbean (WB),WB_LAC,1996,87.77912,93.67079,94.78791,Unknown
+797,Latin America and Caribbean (WB),WB_LAC,1997,88.04446,93.85517,94.84745,Unknown
+798,Latin America and Caribbean (WB),WB_LAC,1998,88.39903,94.119,95.06855,Unknown
+799,Latin America and Caribbean (WB),WB_LAC,1999,88.71655,94.31359,95.3088,Unknown
+800,Latin America and Caribbean (WB),WB_LAC,2000,89.01666,94.49998,95.52891,Unknown
+801,Latin America and Caribbean (WB),WB_LAC,2001,89.17575,94.66916,95.67047,Unknown
+802,Latin America and Caribbean (WB),WB_LAC,2002,89.44306,95.12653,96.00816,Unknown
+803,Latin America and Caribbean (WB),WB_LAC,2003,90.0959,95.97106,96.6719,Unknown
+804,Latin America and Caribbean (WB),WB_LAC,2004,90.37227,96.02989,96.85742,Unknown
+805,Latin America and Caribbean (WB),WB_LAC,2005,90.33941,96.22208,97.04138,Unknown
+806,Latin America and Caribbean (WB),WB_LAC,2006,90.54231,96.45865,97.0112,Unknown
+807,Latin America and Caribbean (WB),WB_LAC,2007,91.39063,96.67873,97.20545,Unknown
+808,Latin America and Caribbean (WB),WB_LAC,2008,91.68934,96.89331,97.37636,Unknown
+809,Latin America and Caribbean (WB),WB_LAC,2009,91.86467,97.12293,97.56849,Unknown
+810,Latin America and Caribbean (WB),WB_LAC,2010,91.78517,96.99602,97.63176,Unknown
+811,Latin America and Caribbean (WB),WB_LAC,2011,92.49057,97.45808,98.0236,Unknown
+812,Latin America and Caribbean (WB),WB_LAC,2012,92.79948,97.6563,98.15077,Unknown
+813,Latin America and Caribbean (WB),WB_LAC,2013,92.78406,97.62371,98.11869,Unknown
+814,Latin America and Caribbean (WB),WB_LAC,2014,93.28205,97.99299,98.40585,Unknown
+815,Latin America and Caribbean (WB),WB_LAC,2015,93.42686,98.05344,98.47674,Unknown
+816,Latin America and Caribbean (WB),WB_LAC,2016,93.86832,98.18215,98.59893,Unknown
+817,Latin America and Caribbean (WB),WB_LAC,2017,93.89947,98.19944,98.55822,Unknown
+818,Latin America and Caribbean (WB),WB_LAC,2018,94.08591,98.28612,98.63194,Unknown
+819,Latin America and Caribbean (WB),WB_LAC,2019,94.25567,98.33218,98.67044,Unknown
+820,Latin America and Caribbean (WB),WB_LAC,2020,94.31331,98.32484,98.66679,Unknown
+821,Latin America and Caribbean (WB),WB_LAC,2021,94.49382,98.37138,98.72587,Unknown
+822,Latin America and Caribbean (WB),WB_LAC,2022,94.64692,98.43216,98.77126,Unknown
+823,Latin America and Caribbean (WB),WB_LAC,2023,94.79001,98.45885,98.80875,Unknown
+840,Latin America and the Caribbean (SDG),NAN,1990,84.4682,89.6204,92.22191,Unknown
+841,Latin America and the Caribbean (SDG),NAN,1991,85.0667,90.36647,92.71183,Unknown
+842,Latin America and the Caribbean (SDG),NAN,1992,85.66582,91.10981,93.19165,Unknown
+843,Latin America and the Caribbean (SDG),NAN,1993,86.25516,91.85501,93.63171,Unknown
+844,Latin America and the Caribbean (SDG),NAN,1994,86.83348,92.59595,94.06359,Unknown
+845,Latin America and the Caribbean (SDG),NAN,1995,87.40642,93.34091,94.48679,Unknown
+846,Latin America and the Caribbean (SDG),NAN,1996,87.77931,93.67088,94.78797,Unknown
+847,Latin America and the Caribbean (SDG),NAN,1997,88.04464,93.85525,94.84751,Unknown
+848,Latin America and the Caribbean (SDG),NAN,1998,88.3992,94.11908,95.06861,Unknown
+849,Latin America and the Caribbean (SDG),NAN,1999,88.71671,94.31367,95.30886,Unknown
+850,Latin America and the Caribbean (SDG),NAN,2000,89.01682,94.50005,95.52896,Unknown
+851,Latin America and the Caribbean (SDG),NAN,2001,89.17591,94.66923,95.67052,Unknown
+852,Latin America and the Caribbean (SDG),NAN,2002,89.44321,95.1266,96.00821,Unknown
+853,Latin America and the Caribbean (SDG),NAN,2003,90.09602,95.97111,96.67193,Unknown
+854,Latin America and the Caribbean (SDG),NAN,2004,90.37239,96.02994,96.85745,Unknown
+855,Latin America and the Caribbean (SDG),NAN,2005,90.33953,96.22213,97.04141,Unknown
+856,Latin America and the Caribbean (SDG),NAN,2006,90.54242,96.45869,97.01123,Unknown
+857,Latin America and the Caribbean (SDG),NAN,2007,91.39071,96.67877,97.20547,Unknown
+858,Latin America and the Caribbean (SDG),NAN,2008,91.68941,96.89334,97.37639,Unknown
+859,Latin America and the Caribbean (SDG),NAN,2009,91.86474,97.12295,97.56851,Unknown
+860,Latin America and the Caribbean (SDG),NAN,2010,91.78525,96.99604,97.63178,Unknown
+861,Latin America and the Caribbean (SDG),NAN,2011,92.49063,97.4581,98.02361,Unknown
+862,Latin America and the Caribbean (SDG),NAN,2012,92.79953,97.65631,98.15077,Unknown
+863,Latin America and the Caribbean (SDG),NAN,2013,92.78411,97.62372,98.11869,Unknown
+864,Latin America and the Caribbean (SDG),NAN,2014,93.28208,97.99299,98.40585,Unknown
+865,Latin America and the Caribbean (SDG),NAN,2015,93.42689,98.05344,98.47674,Unknown
+866,Latin America and the Caribbean (SDG),NAN,2016,93.86834,98.18215,98.59892,Unknown
+867,Latin America and the Caribbean (SDG),NAN,2017,93.89949,98.19944,98.55821,Unknown
+868,Latin America and the Caribbean (SDG),NAN,2018,94.08592,98.28611,98.63194,Unknown
+869,Latin America and the Caribbean (SDG),NAN,2019,94.25568,98.33217,98.67043,Unknown
+870,Latin America and the Caribbean (SDG),NAN,2020,94.31331,98.32483,98.66678,Unknown
+871,Latin America and the Caribbean (SDG),NAN,2021,94.49382,98.37138,98.72585,Unknown
+872,Latin America and the Caribbean (SDG),NAN,2022,94.64692,98.43215,98.77125,Unknown
+873,Latin America and the Caribbean (SDG),NAN,2023,94.79,98.45884,98.80874,Unknown
+875,Latvia,LVA,2000,100.0,100.0,100.0,Europe
+876,Latvia,LVA,2011,100.0,100.0,100.0,Europe
+877,Lebanon,LBN,2007,90.0,98.0,99.0,Asia
+878,Lebanon,LBN,2009,91.0,99.0,99.0,Asia
+879,Lebanon,LBN,2018,93.0,98.0,96.0,Asia
+880,Lesotho,LSO,2000,86.0,85.0,97.0,Africa
+881,Lesotho,LSO,2006,66.0,66.0,85.0,Africa
+882,Lesotho,LSO,2009,86.120435,82.23,94.25,Africa
+883,Lesotho,LSO,2014,86.120435,87.37,96.52,Africa
+884,Lesotho,LSO,2016,97.0,97.0,100.0,Africa
+885,Lesotho,LSO,2018,86.24087,92.35318,98.26914,Africa
+891,Lithuania,LTU,2001,100.0,100.0,100.0,Europe
+892,Lithuania,LTU,2011,100.0,100.0,100.0,Europe
+895,Low-income countries,OWID_LIC,1990,47.39165,67.07243,49.3418,Unknown
+896,Low-income countries,OWID_LIC,1991,47.6823,66.51073,49.06629,Unknown
+897,Low-income countries,OWID_LIC,1992,47.82185,65.81742,48.62732,Unknown
+898,Low-income countries,OWID_LIC,1993,48.03085,65.46683,48.67551,Unknown
+899,Low-income countries,OWID_LIC,1994,48.31109,65.2399,48.86828,Unknown
+900,Low-income countries,OWID_LIC,1995,48.676,65.38342,49.07685,Unknown
+901,Low-income countries,OWID_LIC,1996,49.04267,65.14389,49.51929,Unknown
+902,Low-income countries,OWID_LIC,1997,49.73331,65.1523,50.22734,Unknown
+903,Low-income countries,OWID_LIC,1998,50.43019,65.44507,50.86919,Unknown
+904,Low-income countries,OWID_LIC,1999,50.97881,65.61281,51.3748,Unknown
+905,Low-income countries,OWID_LIC,2000,51.39866,65.38389,52.02636,Unknown
+906,Low-income countries,OWID_LIC,2001,52.04716,65.59562,52.93063,Unknown
+907,Low-income countries,OWID_LIC,2002,52.7164,69.68612,53.16253,Unknown
+908,Low-income countries,OWID_LIC,2003,53.11349,69.71195,53.98688,Unknown
+909,Low-income countries,OWID_LIC,2004,53.58198,70.33244,54.67853,Unknown
+910,Low-income countries,OWID_LIC,2005,53.99721,70.52606,55.26611,Unknown
+911,Low-income countries,OWID_LIC,2006,52.1799,69.59228,53.09764,Unknown
+912,Low-income countries,OWID_LIC,2007,53.41816,70.68146,55.32036,Unknown
+913,Low-income countries,OWID_LIC,2008,54.31401,71.80143,56.8147,Unknown
+914,Low-income countries,OWID_LIC,2009,54.82347,72.47431,57.81614,Unknown
+915,Low-income countries,OWID_LIC,2010,55.31973,72.70415,59.04808,Unknown
+916,Low-income countries,OWID_LIC,2011,57.35872,74.51943,62.78945,Unknown
+917,Low-income countries,OWID_LIC,2012,57.80881,75.36368,63.71834,Unknown
+918,Low-income countries,OWID_LIC,2013,58.65501,76.16065,65.1674,Unknown
+919,Low-income countries,OWID_LIC,2014,59.07083,76.44838,65.83823,Unknown
+920,Low-income countries,OWID_LIC,2015,59.74246,76.84152,67.00946,Unknown
+921,Low-income countries,OWID_LIC,2016,60.4267,77.04158,68.24464,Unknown
+922,Low-income countries,OWID_LIC,2017,61.48362,77.66572,69.65888,Unknown
+923,Low-income countries,OWID_LIC,2018,61.45404,77.19465,69.14331,Unknown
+924,Low-income countries,OWID_LIC,2019,61.52847,77.0154,69.56879,Unknown
+925,Low-income countries,OWID_LIC,2020,61.69004,77.10644,69.91852,Unknown
+926,Low-income countries,OWID_LIC,2021,62.18141,77.44955,70.70328,Unknown
+927,Low-income countries,OWID_LIC,2022,62.63246,77.73687,71.45326,Unknown
+928,Low-income countries,OWID_LIC,2023,63.03853,77.95494,72.08086,Unknown
+944,Lower-middle-income countries,OWID_LMC,1990,52.8069,73.60304,55.96173,Unknown
+945,Lower-middle-income countries,OWID_LMC,1991,53.51564,74.23516,57.30085,Unknown
+946,Lower-middle-income countries,OWID_LMC,1992,54.40485,75.3428,58.55427,Unknown
+947,Lower-middle-income countries,OWID_LMC,1993,55.26998,76.36027,59.53925,Unknown
+948,Lower-middle-income countries,OWID_LMC,1994,56.08274,77.01993,60.99908,Unknown
+949,Lower-middle-income countries,OWID_LMC,1995,56.85776,77.54648,62.32745,Unknown
+950,Lower-middle-income countries,OWID_LMC,1996,57.63437,78.18687,63.6672,Unknown
+951,Lower-middle-income countries,OWID_LMC,1997,58.41293,78.73385,64.86258,Unknown
+952,Lower-middle-income countries,OWID_LMC,1998,61.84885,81.56189,66.68379,Unknown
+953,Lower-middle-income countries,OWID_LMC,1999,62.59148,82.18743,68.19439,Unknown
+954,Lower-middle-income countries,OWID_LMC,2000,62.80231,82.35816,68.52399,Unknown
+955,Lower-middle-income countries,OWID_LMC,2001,63.52992,82.72581,69.86881,Unknown
+956,Lower-middle-income countries,OWID_LMC,2002,64.24833,83.10958,71.17077,Unknown
+957,Lower-middle-income countries,OWID_LMC,2003,65.29472,84.08785,72.1694,Unknown
+958,Lower-middle-income countries,OWID_LMC,2004,65.99687,84.42356,73.45158,Unknown
+959,Lower-middle-income countries,OWID_LMC,2005,65.78602,85.40766,73.48987,Unknown
+960,Lower-middle-income countries,OWID_LMC,2006,65.76852,84.59039,74.40537,Unknown
+961,Lower-middle-income countries,OWID_LMC,2007,66.29194,84.82232,75.41736,Unknown
+962,Lower-middle-income countries,OWID_LMC,2008,66.94372,85.33198,76.5123,Unknown
+963,Lower-middle-income countries,OWID_LMC,2009,67.63524,85.69521,77.57317,Unknown
+964,Lower-middle-income countries,OWID_LMC,2010,69.50833,86.90514,78.85166,Unknown
+965,Lower-middle-income countries,OWID_LMC,2011,69.80986,86.92319,79.65332,Unknown
+966,Lower-middle-income countries,OWID_LMC,2012,70.25576,87.54859,80.83657,Unknown
+967,Lower-middle-income countries,OWID_LMC,2013,71.1596,88.4973,82.33047,Unknown
+968,Lower-middle-income countries,OWID_LMC,2014,71.89687,88.8433,83.46157,Unknown
+969,Lower-middle-income countries,OWID_LMC,2015,72.98467,89.40439,84.5999,Unknown
+970,Lower-middle-income countries,OWID_LMC,2016,73.734,89.7792,85.41834,Unknown
+971,Lower-middle-income countries,OWID_LMC,2017,74.26711,90.19085,85.98297,Unknown
+972,Lower-middle-income countries,OWID_LMC,2018,75.07314,90.54972,86.56847,Unknown
+973,Lower-middle-income countries,OWID_LMC,2019,75.24551,92.6157,88.42201,Unknown
+974,Lower-middle-income countries,OWID_LMC,2020,75.8803,92.83811,88.91847,Unknown
+975,Lower-middle-income countries,OWID_LMC,2021,76.48823,93.04316,89.37158,Unknown
+976,Lower-middle-income countries,OWID_LMC,2022,77.08264,93.21588,89.82658,Unknown
+977,Lower-middle-income countries,OWID_LMC,2023,77.63182,93.37012,90.20733,Unknown
+979,Macao,MAC,2001,91.0,99.0,100.0,Asia
+980,Macao,MAC,2006,93.0,100.0,100.0,Asia
+981,Macao,MAC,2011,96.0,100.0,100.0,Asia
+982,Macao,MAC,2016,97.0,100.0,100.0,Asia
+983,Madagascar,MDG,2000,71.0,73.0,68.0,Africa
+984,Madagascar,MDG,2005,59.0,59.0,56.0,Africa
+985,Madagascar,MDG,2012,72.0,78.0,75.0,Africa
+986,Madagascar,MDG,2018,77.0,81.0,79.0,Africa
+987,Madagascar,MDG,2021,74.68614,82.52617,82.23735,Africa
+989,Malawi,MWI,1998,64.0,82.0,71.0,Africa
+990,Malawi,MWI,2006,67.076135,81.650665,72.23,Africa
+991,Malawi,MWI,2014,67.076135,81.650665,75.73,Africa
+992,Malawi,MWI,2020,70.15227,81.30133,80.14176,Africa
+994,Malaysia,MYS,1991,83.0,96.0,95.0,Asia
+995,Malaysia,MYS,2000,89.0,97.0,97.0,Asia
+996,Malaysia,MYS,2010,93.0,98.0,98.0,Asia
+997,Malaysia,MYS,2016,95.0,97.0,98.0,Asia
+998,Malaysia,MYS,2017,95.0,97.0,97.0,Asia
+999,Malaysia,MYS,2018,95.0,97.0,97.0,Asia
+1000,Malaysia,MYS,2019,95.0,97.0,97.0,Asia
+1001,Malaysia,MYS,2022,96.0,99.0,98.0,Asia
+1004,Maldives,MDV,1990,96.0,98.0,98.0,Asia
+1005,Maldives,MDV,1995,96.0,98.0,98.0,Asia
+1006,Maldives,MDV,2000,96.0,98.0,98.0,Asia
+1007,Maldives,MDV,2006,98.0,99.0,99.0,Asia
+1008,Maldives,MDV,2014,99.0,99.0,99.0,Asia
+1009,Maldives,MDV,2016,98.0,98.0,99.0,Asia
+1010,Maldives,MDV,2017,94.50551,97.31116,99.67299,Asia
+1011,Maldives,MDV,2019,98.21186,98.62147,98.86908,Asia
+1013,Mali,MLI,1998,19.0,32.0,17.0,Africa
+1014,Mali,MLI,2003,24.0,56.0,34.0,Africa
+1015,Mali,MLI,2006,26.0,47.0,31.0,Africa
+1016,Mali,MLI,2010,31.0,56.0,34.0,Africa
+1017,Mali,MLI,2011,31.0,56.0,30.0,Africa
+1018,Mali,MLI,2015,33.0,61.0,39.0,Africa
+1019,Mali,MLI,2018,35.0,58.0,43.0,Africa
+1020,Mali,MLI,2020,31.0,44.16,60.92,Africa
+1022,Malta,MLT,1995,88.0,94.0,98.0,Europe
+1023,Malta,MLT,2005,92.0,97.0,99.0,Europe
+1024,Malta,MLT,2011,93.0,98.0,99.0,Europe
+1025,Marshall Islands,MHL,2011,98.0,98.0,99.0,Oceania
+1027,Mauritania,MRT,2000,51.0,68.0,55.0,Africa
+1028,Mauritania,MRT,2007,60.76483,74.629485,47.94,Africa
+1029,Mauritania,MRT,2011,60.76483,74.629485,57.65,Africa
+1030,Mauritania,MRT,2013,62.0,74.0,68.0,Africa
+1031,Mauritania,MRT,2015,65.11202,86.73236,75.69968,Africa
+1032,Mauritania,MRT,2020,59.52966,75.25897,66.98027,Africa
+1033,Mauritius,MUS,1990,80.0,91.0,92.0,Africa
+1034,Mauritius,MUS,2000,84.0,94.0,95.0,Africa
+1035,Mauritius,MUS,2011,89.0,98.0,99.0,Africa
+1036,Mauritius,MUS,2012,92.0,94.0,95.0,Africa
+1037,Mauritius,MUS,2013,91.0,94.0,95.0,Africa
+1038,Mauritius,MUS,2014,92.0,94.0,95.0,Africa
+1039,Mauritius,MUS,2015,93.0,94.0,95.0,Africa
+1040,Mauritius,MUS,2016,93.0,94.0,95.0,Africa
+1042,Mexico,MEX,1990,88.0,96.0,95.0,North America
+1043,Mexico,MEX,2000,91.0,97.2,97.4,North America
+1044,Mexico,MEX,2002,90.0,97.8,97.2,North America
+1045,Mexico,MEX,2004,91.0,97.1,97.5,North America
+1046,Mexico,MEX,2005,92.0,98.0,98.0,North America
+1047,Mexico,MEX,2006,92.0,98.1,97.7,North America
+1048,Mexico,MEX,2007,93.0,98.0,98.0,North America
+1049,Mexico,MEX,2008,93.0,98.2,98.3,North America
+1050,Mexico,MEX,2009,93.0,99.0,98.0,North America
+1051,Mexico,MEX,2010,93.0,98.2,98.6,North America
+1052,Mexico,MEX,2011,94.0,98.0,99.0,North America
+1053,Mexico,MEX,2012,94.0,98.6,98.9,North America
+1054,Mexico,MEX,2013,94.0,99.0,99.0,North America
+1055,Mexico,MEX,2014,95.0,98.4,98.9,North America
+1056,Mexico,MEX,2015,94.0,99.0,99.0,North America
+1057,Mexico,MEX,2016,95.0,98.5,98.7,North America
+1058,Mexico,MEX,2017,95.0,99.0,99.0,North America
+1059,Mexico,MEX,2018,95.0,98.4,98.8,North America
+1060,Mexico,MEX,2020,95.0,98.8,99.1,North America
+1061,Mexico,MEX,2022,93.0,98.7,99.2,North America
+1079,Middle East and North Africa (WB),NAN,1990,58.23571,85.08913,68.98918,Unknown
+1080,Middle East and North Africa (WB),NAN,1991,59.42651,86.2941,70.65865,Unknown
+1081,Middle East and North Africa (WB),NAN,1992,60.52205,86.98366,72.12407,Unknown
+1082,Middle East and North Africa (WB),NAN,1993,61.38714,87.18237,71.6707,Unknown
+1083,Middle East and North Africa (WB),NAN,1994,62.34871,87.6795,72.96099,Unknown
+1084,Middle East and North Africa (WB),NAN,1995,63.82514,88.37237,74.85748,Unknown
+1085,Middle East and North Africa (WB),NAN,1996,64.96068,88.87634,76.20496,Unknown
+1086,Middle East and North Africa (WB),NAN,1997,66.06362,89.3345,77.50701,Unknown
+1087,Middle East and North Africa (WB),NAN,1998,67.26733,89.66076,78.6955,Unknown
+1088,Middle East and North Africa (WB),NAN,1999,68.36744,90.00801,79.90238,Unknown
+1089,Middle East and North Africa (WB),NAN,2000,69.40159,90.32751,80.99898,Unknown
+1090,Middle East and North Africa (WB),NAN,2001,70.53242,90.79612,82.14067,Unknown
+1091,Middle East and North Africa (WB),NAN,2002,71.56456,91.14309,83.16963,Unknown
+1092,Middle East and North Africa (WB),NAN,2003,74.12706,92.80639,83.72966,Unknown
+1093,Middle East and North Africa (WB),NAN,2004,74.96323,93.05454,84.65085,Unknown
+1094,Middle East and North Africa (WB),NAN,2005,75.57109,93.20441,85.25057,Unknown
+1095,Middle East and North Africa (WB),NAN,2006,74.59212,92.64047,86.09961,Unknown
+1096,Middle East and North Africa (WB),NAN,2007,75.36998,93.14143,86.97756,Unknown
+1097,Middle East and North Africa (WB),NAN,2008,77.08521,93.9046,88.15434,Unknown
+1098,Middle East and North Africa (WB),NAN,2009,76.01827,91.90152,85.37437,Unknown
+1099,Middle East and North Africa (WB),NAN,2010,76.60938,92.09109,85.75135,Unknown
+1100,Middle East and North Africa (WB),NAN,2011,77.32386,92.40269,85.80755,Unknown
+1101,Middle East and North Africa (WB),NAN,2012,77.99774,92.95354,86.87201,Unknown
+1102,Middle East and North Africa (WB),NAN,2013,78.60817,93.12824,87.79656,Unknown
+1103,Middle East and North Africa (WB),NAN,2014,78.98551,93.1035,88.02022,Unknown
+1104,Middle East and North Africa (WB),NAN,2015,79.63974,93.10533,88.29764,Unknown
+1105,Middle East and North Africa (WB),NAN,2016,78.47635,91.75193,86.80402,Unknown
+1106,Middle East and North Africa (WB),NAN,2017,78.92874,91.8816,87.18054,Unknown
+1107,Middle East and North Africa (WB),NAN,2018,79.25672,91.98373,87.47592,Unknown
+1108,Middle East and North Africa (WB),NAN,2019,79.55386,92.13213,87.80644,Unknown
+1109,Middle East and North Africa (WB),NAN,2020,79.89577,92.31631,88.12337,Unknown
+1110,Middle East and North Africa (WB),NAN,2021,80.30119,92.55002,88.45477,Unknown
+1111,Middle East and North Africa (WB),NAN,2022,80.6111,92.67047,88.69928,Unknown
+1112,Middle East and North Africa (WB),NAN,2023,80.94914,92.76265,88.89105,Unknown
+1128,Middle-income countries,NAN,1990,70.69976,86.49629,77.18838,Unknown
+1129,Middle-income countries,NAN,1991,71.22915,86.7337,77.76612,Unknown
+1130,Middle-income countries,NAN,1992,71.83592,87.15431,78.27636,Unknown
+1131,Middle-income countries,NAN,1993,72.41556,87.55365,78.67757,Unknown
+1132,Middle-income countries,NAN,1994,72.96025,87.75785,79.23101,Unknown
+1133,Middle-income countries,NAN,1995,73.51708,87.93865,79.80355,Unknown
+1134,Middle-income countries,NAN,1996,74.0451,88.12213,80.34395,Unknown
+1135,Middle-income countries,NAN,1997,76.71142,88.77795,81.90885,Unknown
+1136,Middle-income countries,NAN,1998,78.29854,90.0512,82.65903,Unknown
+1137,Middle-income countries,NAN,1999,78.73321,90.28239,83.27791,Unknown
+1138,Middle-income countries,NAN,2000,78.97723,90.33717,83.34249,Unknown
+1139,Middle-income countries,NAN,2001,79.38092,90.51095,83.98695,Unknown
+1140,Middle-income countries,NAN,2002,79.81483,90.74979,84.67358,Unknown
+1141,Middle-income countries,NAN,2003,80.44843,91.35642,85.30474,Unknown
+1142,Middle-income countries,NAN,2004,80.87951,91.55407,85.99099,Unknown
+1143,Middle-income countries,NAN,2005,80.87994,92.06743,86.04476,Unknown
+1144,Middle-income countries,NAN,2006,80.98057,91.59686,86.39862,Unknown
+1145,Middle-income countries,NAN,2007,81.68252,91.74972,86.94045,Unknown
+1146,Middle-income countries,NAN,2008,82.1301,92.10284,87.56419,Unknown
+1147,Middle-income countries,NAN,2009,82.41629,92.06343,87.81871,Unknown
+1148,Middle-income countries,NAN,2010,83.27524,92.6045,88.37341,Unknown
+1149,Middle-income countries,NAN,2011,83.41603,92.54603,88.65865,Unknown
+1150,Middle-income countries,NAN,2012,83.67213,92.80064,89.15755,Unknown
+1151,Middle-income countries,NAN,2013,84.04509,93.1949,89.80436,Unknown
+1152,Middle-income countries,NAN,2014,84.49078,93.34903,90.32415,Unknown
+1153,Middle-income countries,NAN,2015,84.97399,93.55546,90.80292,Unknown
+1154,Middle-income countries,NAN,2016,85.37055,93.68402,91.14309,Unknown
+1155,Middle-income countries,NAN,2017,85.5536,93.79107,91.32096,Unknown
+1156,Middle-income countries,NAN,2018,85.94582,93.95203,91.5865,Unknown
+1157,Middle-income countries,NAN,2019,86.11558,95.14548,92.6448,Unknown
+1158,Middle-income countries,NAN,2020,86.40705,95.25028,92.89353,Unknown
+1159,Middle-income countries,NAN,2021,86.65189,95.33419,93.1186,Unknown
+1160,Middle-income countries,NAN,2022,86.95844,95.42441,93.37184,Unknown
+1161,Middle-income countries,NAN,2023,87.22839,95.49074,93.56737,Unknown
+1163,Moldova,MDA,2000,97.0,99.0,100.0,Europe
+1164,Moldova,MDA,2005,98.0,99.87,99.95,Europe
+1165,Moldova,MDA,2012,98.0,100.0,99.84,Europe
+1166,Moldova,MDA,2014,99.0,100.0,100.0,Europe
+1167,Mongolia,MNG,2000,98.0,97.0,98.0,Asia
+1168,Mongolia,MNG,2010,98.0,98.0,99.0,Asia
+1169,Mongolia,MNG,2018,96.89635,99.6363,99.42351,Asia
+1170,Mongolia,MNG,2020,99.0,99.0,99.0,Asia
+1171,Mongolia,MNG,2022,98.72622,99.61688,99.77098,Asia
+1173,Montenegro,MNE,1991,93.0,99.0,99.0,Europe
+1174,Montenegro,MNE,2003,98.0,99.0,99.0,Europe
+1175,Montenegro,MNE,2005,98.0,99.0,99.21,Europe
+1176,Montenegro,MNE,2011,98.0,99.0,99.0,Europe
+1177,Montenegro,MNE,2013,98.0,99.0,99.76,Europe
+1178,Montenegro,MNE,2018,98.5344,96.23099,98.95459,Europe
+1180,Morocco,MAR,1994,42.0,71.0,46.0,Africa
+1181,Morocco,MAR,2004,52.0,81.0,60.0,Africa
+1182,Morocco,MAR,2008,55.0,86.0,70.0,Africa
+1183,Morocco,MAR,2009,56.0,87.0,72.0,Africa
+1184,Morocco,MAR,2011,67.0,89.0,74.0,Africa
+1185,Morocco,MAR,2012,69.0,94.0,88.0,Africa
+1186,Morocco,MAR,2014,76.0,86.5,71.0,Africa
+1188,Mozambique,MOZ,1997,39.0,59.0,37.0,Africa
+1189,Mozambique,MOZ,2003,48.0,74.0,50.0,Africa
+1190,Mozambique,MOZ,2008,53.5,76.5,39.45,Africa
+1191,Mozambique,MOZ,2009,51.0,80.0,57.0,Africa
+1192,Mozambique,MOZ,2015,56.0,79.0,63.0,Africa
+1193,Mozambique,MOZ,2017,61.0,77.0,65.0,Africa
+1194,Mozambique,MOZ,2020,60.0,76.0,65.0,Africa
+1196,Myanmar,MMR,2000,90.0,96.0,93.0,Asia
+1197,Myanmar,MMR,2014,90.0,94.0,94.0,Asia
+1198,Myanmar,MMR,2016,90.0,91.15811,89.64611,Asia
+1199,Myanmar,MMR,2019,89.0,95.0,96.0,Asia
+1200,Namibia,NAM,1991,76.0,86.0,90.0,Africa
+1201,Namibia,NAM,2000,85.0,88.26,90.65,Africa
+1202,Namibia,NAM,2001,85.0,91.0,94.0,Africa
+1203,Namibia,NAM,2007,85.0,88.77,93.54,Africa
+1204,Namibia,NAM,2011,88.0,93.0,95.0,Africa
+1205,Namibia,NAM,2013,85.0,92.08,96.09,Africa
+1208,Nepal,NPL,1991,33.0,68.0,33.0,Asia
+1209,Nepal,NPL,2001,49.0,81.0,60.0,Asia
+1210,Nepal,NPL,2006,60.0,94.24,75.51,Asia
+1211,Nepal,NPL,2011,60.0,90.0,80.0,Asia
+1212,Nepal,NPL,2016,65.50101,94.43616,84.58498,Asia
+1213,Nepal,NPL,2019,68.7125,96.80686,92.07302,Asia
+1214,Nepal,NPL,2022,60.0,97.16,89.2,Asia
+1217,New Caledonia,NCL,1996,96.0,99.0,99.0,Oceania
+1218,Nicaragua,NIC,2001,77.0,85.3,89.4,North America
+1219,Nicaragua,NIC,2005,78.0,89.4,92.7,North America
+1220,Nicaragua,NIC,2009,77.5,92.6,94.8,North America
+1221,Nicaragua,NIC,2014,77.5,94.1,96.6,North America
+1222,Niger,NER,2001,14.0,26.0,14.0,Africa
+1223,Niger,NER,2005,29.0,52.0,23.0,Africa
+1224,Niger,NER,2006,31.0,33.02,11.17,Africa
+1225,Niger,NER,2012,31.0,49.0,32.0,Africa
+1226,Niger,NER,2018,33.04745,56.88975,36.36699,Africa
+1227,Niger,NER,2022,35.60971,63.96316,44.7403,Africa
+1228,Nigeria,NGA,1991,55.0,81.0,62.0,Africa
+1229,Nigeria,NGA,2003,55.0,78.0,61.0,Africa
+1230,Nigeria,NGA,2006,70.0,83.0,75.0,Africa
+1231,Nigeria,NGA,2007,58.22134,78.46712,70.18,Africa
+1232,Nigeria,NGA,2008,58.22134,78.5,51.6,Africa
+1233,Nigeria,NGA,2011,58.22134,78.46712,79.84,Africa
+1234,Nigeria,NGA,2013,58.22134,86.17,70.75,Africa
+1235,Nigeria,NGA,2016,58.22134,78.43424,67.12351,Africa
+1236,Nigeria,NGA,2018,58.22134,71.80612,60.39587,Africa
+1237,Nigeria,NGA,2021,63.15554,77.77638,69.04957,Africa
+1238,North America (WB),WB_NA,2003,98.61992,99.62593,99.54726,Unknown
+1239,North America (WB),WB_NA,2004,98.63156,99.62974,99.54986,Unknown
+1240,North America (WB),WB_NA,2005,98.64237,99.63311,99.55087,Unknown
+1241,North America (WB),WB_NA,2006,98.65695,99.63755,99.55211,Unknown
+1242,North America (WB),WB_NA,2007,98.66643,99.63883,99.55438,Unknown
+1243,North America (WB),WB_NA,2008,98.68658,99.6403,99.55452,Unknown
+1244,North America (WB),WB_NA,2017,98.75348,99.6591,99.56526,Unknown
+1245,North America (WB),WB_NA,2018,98.75979,99.66024,99.56524,Unknown
+1246,North America (WB),WB_NA,2019,98.76517,99.66159,99.56584,Unknown
+1247,North America (WB),WB_NA,2020,98.77029,99.66034,99.56623,Unknown
+1248,North America (WB),WB_NA,2021,98.77717,99.66233,99.56689,Unknown
+1249,North America (WB),WB_NA,2022,98.77941,99.66295,99.567,Unknown
+1250,"Korea, Dem. People's Rep.",PRK,2008,100.0,100.0,100.0,Asia
+1251,North Macedonia,MKD,1994,94.0,99.0,99.0,Europe
+1252,North Macedonia,MKD,2002,96.0,99.0,98.0,Europe
+1253,North Macedonia,MKD,2005,95.0,99.0,98.69,Europe
+1254,North Macedonia,MKD,2011,95.0,99.0,99.36,Europe
+1255,North Macedonia,MKD,2018,95.0,99.0,98.74764,Europe
+1270,Northern Africa and Western Asia (SDG),NAN,1990,64.19637,86.77123,72.29262,Unknown
+1271,Northern Africa and Western Asia (SDG),NAN,1991,65.00349,87.62791,73.40488,Unknown
+1272,Northern Africa and Western Asia (SDG),NAN,1992,65.77178,88.09057,74.42594,Unknown
+1273,Northern Africa and Western Asia (SDG),NAN,1993,66.33577,88.13447,73.79197,Unknown
+1274,Northern Africa and Western Asia (SDG),NAN,1994,67.05767,88.44629,74.7156,Unknown
+1275,Northern Africa and Western Asia (SDG),NAN,1995,67.79916,88.81908,75.68437,Unknown
+1276,Northern Africa and Western Asia (SDG),NAN,1996,68.66977,89.17943,76.75329,Unknown
+1277,Northern Africa and Western Asia (SDG),NAN,1997,69.50703,89.49842,77.78434,Unknown
+1278,Northern Africa and Western Asia (SDG),NAN,1998,70.41439,89.68784,78.69692,Unknown
+1279,Northern Africa and Western Asia (SDG),NAN,1999,71.24101,89.90529,79.65437,Unknown
+1280,Northern Africa and Western Asia (SDG),NAN,2000,72.16486,90.36577,80.47546,Unknown
+1281,Northern Africa and Western Asia (SDG),NAN,2001,73.03478,90.72356,81.42355,Unknown
+1282,Northern Africa and Western Asia (SDG),NAN,2002,73.83571,90.98169,82.30246,Unknown
+1283,Northern Africa and Western Asia (SDG),NAN,2003,75.93867,92.36484,82.6261,Unknown
+1284,Northern Africa and Western Asia (SDG),NAN,2004,76.60167,92.53676,83.45652,Unknown
+1285,Northern Africa and Western Asia (SDG),NAN,2005,77.18137,92.72336,84.12263,Unknown
+1286,Northern Africa and Western Asia (SDG),NAN,2006,75.35314,90.81431,83.61319,Unknown
+1287,Northern Africa and Western Asia (SDG),NAN,2007,76.0082,91.32681,84.49342,Unknown
+1288,Northern Africa and Western Asia (SDG),NAN,2008,76.72649,91.77027,85.2762,Unknown
+1289,Northern Africa and Western Asia (SDG),NAN,2009,76.07653,90.00552,83.06166,Unknown
+1290,Northern Africa and Western Asia (SDG),NAN,2010,76.8703,90.27802,83.64832,Unknown
+1291,Northern Africa and Western Asia (SDG),NAN,2011,78.47644,90.83069,84.23535,Unknown
+1292,Northern Africa and Western Asia (SDG),NAN,2012,79.18889,91.40776,85.4149,Unknown
+1293,Northern Africa and Western Asia (SDG),NAN,2013,79.80632,91.66172,86.49718,Unknown
+1294,Northern Africa and Western Asia (SDG),NAN,2014,80.18829,91.6782,86.83956,Unknown
+1295,Northern Africa and Western Asia (SDG),NAN,2015,80.74607,91.68989,87.19533,Unknown
+1296,Northern Africa and Western Asia (SDG),NAN,2016,79.70249,90.51795,86.01057,Unknown
+1297,Northern Africa and Western Asia (SDG),NAN,2017,80.08974,90.6555,86.46706,Unknown
+1298,Northern Africa and Western Asia (SDG),NAN,2018,80.34868,90.74045,86.80387,Unknown
+1299,Northern Africa and Western Asia (SDG),NAN,2019,80.59253,90.84184,87.07572,Unknown
+1300,Northern Africa and Western Asia (SDG),NAN,2020,80.83071,90.97112,87.32796,Unknown
+1301,Northern Africa and Western Asia (SDG),NAN,2021,81.11396,91.14234,87.58399,Unknown
+1302,Northern Africa and Western Asia (SDG),NAN,2022,81.32228,91.21332,87.76496,Unknown
+1303,Northern Africa and Western Asia (SDG),NAN,2023,81.52536,91.25193,87.87527,Unknown
+1304,Oceania (excluding Australia and New Zealand) (SDG),NAN,1994,63.83721,77.99778,69.92531,Unknown
+1305,Oceania (excluding Australia and New Zealand) (SDG),NAN,1995,63.73516,77.93086,69.80773,Unknown
+1306,Oceania (excluding Australia and New Zealand) (SDG),NAN,1996,64.12549,77.80159,70.52277,Unknown
+1307,Oceania (excluding Australia and New Zealand) (SDG),NAN,1997,64.51518,77.57193,71.17595,Unknown
+1308,Oceania (excluding Australia and New Zealand) (SDG),NAN,1998,64.89708,77.23113,71.75108,Unknown
+1309,Oceania (excluding Australia and New Zealand) (SDG),NAN,1999,65.18096,76.60148,72.01319,Unknown
+1310,Oceania (excluding Australia and New Zealand) (SDG),NAN,2000,65.35132,75.68379,71.95756,Unknown
+1311,Oceania (excluding Australia and New Zealand) (SDG),NAN,2001,65.67382,75.20317,72.38272,Unknown
+1312,Oceania (excluding Australia and New Zealand) (SDG),NAN,2002,65.98396,74.65344,72.7736,Unknown
+1313,Oceania (excluding Australia and New Zealand) (SDG),NAN,2003,66.2849,74.06713,73.14567,Unknown
+1314,Oceania (excluding Australia and New Zealand) (SDG),NAN,2004,66.58231,73.51779,73.54148,Unknown
+1315,Oceania (excluding Australia and New Zealand) (SDG),NAN,2005,66.86126,72.99228,73.94499,Unknown
+1316,Oceania (excluding Australia and New Zealand) (SDG),NAN,2006,67.13211,72.42972,74.27674,Unknown
+1317,Oceania (excluding Australia and New Zealand) (SDG),NAN,2007,67.3978,71.91764,74.65142,Unknown
+1318,Oceania (excluding Australia and New Zealand) (SDG),NAN,2008,67.65311,71.43784,75.06341,Unknown
+1319,Oceania (excluding Australia and New Zealand) (SDG),NAN,2009,67.89148,71.16369,75.7507,Unknown
+1320,Oceania (excluding Australia and New Zealand) (SDG),NAN,2010,68.12718,71.10046,76.70676,Unknown
+1321,Oceania (excluding Australia and New Zealand) (SDG),NAN,2011,68.01376,70.99472,76.65435,Unknown
+1322,Oceania (excluding Australia and New Zealand) (SDG),NAN,2012,67.90237,70.90169,76.61355,Unknown
+1323,Oceania (excluding Australia and New Zealand) (SDG),NAN,2013,67.79107,70.80942,76.57255,Unknown
+1324,Oceania (excluding Australia and New Zealand) (SDG),NAN,2014,66.96753,70.69678,76.51877,Unknown
+1325,Oceania (excluding Australia and New Zealand) (SDG),NAN,2016,66.96753,70.49173,76.40004,Unknown
+1326,Oceania (excluding Australia and New Zealand) (SDG),NAN,2017,67.29137,70.40302,76.33891,Unknown
+1327,Oceania (excluding Australia and New Zealand) (SDG),NAN,2018,67.18698,70.31829,76.28157,Unknown
+1328,Oceania (excluding Australia and New Zealand) (SDG),NAN,2019,67.08638,70.24382,76.2324,Unknown
+1329,Oceania (excluding Australia and New Zealand) (SDG),NAN,2020,66.98972,70.17836,76.19174,Unknown
+1330,Oceania (excluding Australia and New Zealand) (SDG),NAN,2021,66.96753,70.16173,76.17388,Unknown
+1331,Oman,OMN,2003,66.0,66.0,85.0,Asia
+1332,Oman,OMN,2008,87.0,98.0,98.0,Asia
+1333,Oman,OMN,2010,87.0,97.0,98.0,Asia
+1334,Oman,OMN,2015,93.0,99.0,99.0,Asia
+1335,Oman,OMN,2017,96.0,98.0,99.0,Asia
+1336,Oman,OMN,2018,96.0,98.0,99.0,Asia
+1337,Oman,OMN,2020,97.0,100.0,100.0,Asia
+1338,Oman,OMN,2022,97.0,100.0,100.0,Asia
+1340,Pakistan,PAK,1998,43.0,67.0,43.0,Asia
+1341,Pakistan,PAK,2005,50.0,77.0,53.0,Asia
+1342,Pakistan,PAK,2006,54.0,79.0,58.0,Asia
+1343,Pakistan,PAK,2007,52.0,75.0,57.0,Asia
+1344,Pakistan,PAK,2008,56.0,79.0,61.0,Asia
+1345,Pakistan,PAK,2009,55.0,79.0,61.0,Asia
+1346,Pakistan,PAK,2010,55.0,80.0,62.0,Asia
+1347,Pakistan,PAK,2011,55.0,78.0,63.0,Asia
+1348,Pakistan,PAK,2012,57.0,80.0,64.0,Asia
+1349,Pakistan,PAK,2013,56.0,79.0,63.0,Asia
+1350,Pakistan,PAK,2014,57.0,80.0,66.0,Asia
+1351,Pakistan,PAK,2017,59.0,81.0,68.0,Asia
+1352,Pakistan,PAK,2018,57.0,80.0,64.0,Asia
+1353,Pakistan,PAK,2019,58.0,80.0,65.0,Asia
+1354,Pakistan,PAK,2021,58.8561,79.45763,66.52292,Asia
+1356,Palau,PLW,2013,100.0,100.0,100.0,Oceania
+1357,Palau,PLW,2015,97.0,98.0,99.0,Oceania
+1358,Palestine,PSE,1997,86.0,97.0,97.0,Asia
+1359,Palestine,PSE,2004,92.0,99.0,99.0,Asia
+1360,Palestine,PSE,2006,93.0,99.0,99.0,Asia
+1361,Palestine,PSE,2007,94.0,99.0,99.0,Asia
+1362,Palestine,PSE,2008,94.0,99.0,99.0,Asia
+1363,Palestine,PSE,2009,94.0,99.0,99.0,Asia
+1364,Palestine,PSE,2010,95.0,99.0,99.0,Asia
+1365,Palestine,PSE,2011,95.0,99.0,99.0,Asia
+1366,Palestine,PSE,2012,96.0,99.0,99.0,Asia
+1367,Palestine,PSE,2013,96.0,99.0,99.0,Asia
+1368,Palestine,PSE,2014,96.0,99.0,99.0,Asia
+1369,Palestine,PSE,2015,96.0,99.0,99.0,Asia
+1370,Palestine,PSE,2016,97.0,99.0,99.0,Asia
+1371,Palestine,PSE,2017,97.0,99.0,99.0,Asia
+1372,Palestine,PSE,2018,97.0,99.0,99.0,Asia
+1373,Palestine,PSE,2019,97.0,99.0,99.0,Asia
+1374,Palestine,PSE,2020,98.0,99.0,99.0,Asia
+1375,Palestine,PSE,2022,98.0,99.0,99.0,Asia
+1377,Panama,PAN,1990,89.0,95.0,95.0,North America
+1378,Panama,PAN,2000,92.0,97.0,96.0,North America
+1379,Panama,PAN,2010,94.0,98.0,97.0,North America
+1380,Panama,PAN,2014,94.0,98.4,97.6,North America
+1381,Panama,PAN,2015,94.0,98.4,98.1,North America
+1382,Panama,PAN,2016,94.0,99.1,98.4,North America
+1383,Panama,PAN,2017,94.0,99.3,98.8,North America
+1384,Panama,PAN,2018,95.0,99.3,98.9,North America
+1385,Panama,PAN,2019,96.0,98.9,98.9,North America
+1386,Panama,PAN,2021,94.0,99.3,99.2,North America
+1387,Panama,PAN,2022,94.0,99.4,99.3,North America
+1388,Panama,PAN,2023,94.0,98.8,98.9,North America
+1389,Papua New Guinea,PNG,2000,57.0,69.0,64.0,Oceania
+1390,Papua New Guinea,PNG,2017,70.06368,87.25939,78.08662,Oceania
+1392,Paraguay,PRY,1992,90.0,96.0,95.0,South America
+1393,Paraguay,PRY,2001,94.0,95.7,95.6,South America
+1394,Paraguay,PRY,2002,94.0,97.6,97.3,South America
+1395,Paraguay,PRY,2003,94.0,97.3,97.5,South America
+1396,Paraguay,PRY,2004,94.0,97.3,97.2,South America
+1397,Paraguay,PRY,2005,94.0,97.6,98.1,South America
+1398,Paraguay,PRY,2006,94.0,98.4,97.9,South America
+1399,Paraguay,PRY,2007,95.0,98.6,98.8,South America
+1400,Paraguay,PRY,2008,93.0,97.6,98.2,South America
+1401,Paraguay,PRY,2009,94.0,98.0,99.0,South America
+1402,Paraguay,PRY,2010,94.0,98.5,98.6,South America
+1403,Paraguay,PRY,2011,94.0,98.3,98.7,South America
+1404,Paraguay,PRY,2012,94.0,98.3,98.1,South America
+1405,Paraguay,PRY,2013,95.0,98.6,99.2,South America
+1406,Paraguay,PRY,2014,95.0,99.0,98.5,South America
+1407,Paraguay,PRY,2015,96.0,98.4,99.0,South America
+1408,Paraguay,PRY,2016,95.0,98.2,98.7,South America
+1409,Paraguay,PRY,2017,94.0,97.7,98.9,South America
+1410,Paraguay,PRY,2018,94.0,97.7,98.9,South America
+1411,Paraguay,PRY,2019,93.0,98.0,98.7,South America
+1412,Paraguay,PRY,2020,95.0,98.6,98.7,South America
+1413,Paraguay,PRY,2021,94.0,98.1,99.2,South America
+1414,Paraguay,PRY,2022,94.0,98.5,98.8,South America
+1415,Paraguay,PRY,2023,94.0,98.8,99.0,South America
+1417,Peru,PER,1993,87.0,97.0,94.0,South America
+1418,Peru,PER,2000,94.0,99.1,96.1,South America
+1419,Peru,PER,2001,94.0,98.2,96.1,South America
+1420,Peru,PER,2002,94.0,97.6,95.9,South America
+1421,Peru,PER,2003,94.0,97.6,96.0,South America
+1422,Peru,PER,2004,88.0,98.4,96.3,South America
+1423,Peru,PER,2005,88.0,98.1,96.8,South America
+1424,Peru,PER,2006,89.0,98.6,97.3,South America
+1425,Peru,PER,2007,90.0,98.1,97.0,South America
+1426,Peru,PER,2008,94.0,98.2,97.5,South America
+1427,Peru,PER,2009,94.0,98.7,97.9,South America
+1428,Peru,PER,2010,94.0,98.6,98.0,South America
+1429,Peru,PER,2011,94.0,98.6,98.3,South America
+1430,Peru,PER,2012,94.0,98.7,98.7,South America
+1431,Peru,PER,2013,94.0,98.9,98.9,South America
+1432,Peru,PER,2014,94.0,99.2,98.8,South America
+1433,Peru,PER,2015,94.0,99.3,98.8,South America
+1434,Peru,PER,2016,94.0,99.1,98.8,South America
+1435,Peru,PER,2017,94.0,99.3,98.9,South America
+1436,Peru,PER,2018,94.0,99.1,99.0,South America
+1437,Peru,PER,2019,94.0,99.1,99.1,South America
+1438,Peru,PER,2020,94.0,99.6,99.4,South America
+1439,Peru,PER,2021,94.0,99.1,99.2,South America
+1440,Peru,PER,2022,94.0,99.3,99.3,South America
+1441,Peru,PER,2023,94.0,99.3,99.4,South America
+1443,Philippines,PHL,1990,94.0,96.0,97.0,Asia
+1444,Philippines,PHL,1994,94.0,96.0,96.0,Asia
+1445,Philippines,PHL,2000,93.0,94.0,96.0,Asia
+1446,Philippines,PHL,2003,93.0,94.0,97.0,Asia
+1447,Philippines,PHL,2008,95.0,97.0,98.0,Asia
+1448,Philippines,PHL,2013,96.0,97.0,99.0,Asia
+1449,Philippines,PHL,2015,98.0,99.0,99.0,Asia
+1450,Philippines,PHL,2017,95.0,100.0,100.0,Asia
+1451,Philippines,PHL,2019,96.0,98.0,99.0,Asia
+1452,Philippines,PHL,2020,98.0,99.0,99.0,Asia
+1453,Philippines,PHL,2022,95.0,100.0,99.51506,Asia
+1456,Portugal,PRT,1991,88.0,99.0,99.0,Europe
+1457,Portugal,PRT,2011,94.0,99.0,99.0,Europe
+1459,Puerto Rico,PRI,1990,90.0,92.0,94.0,North America
+1460,Puerto Rico,PRI,2010,92.0,99.0,99.0,North America
+1461,Puerto Rico,PRI,2017,92.0,92.0,92.0,North America
+1463,Qatar,QAT,1997,83.0,94.0,96.0,Asia
+1464,Qatar,QAT,2004,89.0,95.0,98.0,Asia
+1465,Qatar,QAT,2007,93.0,99.0,99.0,Asia
+1466,Qatar,QAT,2008,94.0,95.0,97.0,Asia
+1467,Qatar,QAT,2009,95.0,98.0,98.0,Asia
+1468,Qatar,QAT,2010,96.0,96.0,98.0,Asia
+1469,Qatar,QAT,2011,96.0,98.0,99.0,Asia
+1470,Qatar,QAT,2012,97.0,99.0,100.0,Asia
+1471,Qatar,QAT,2013,97.0,99.0,99.0,Asia
+1472,Qatar,QAT,2014,98.0,98.0,100.0,Asia
+1474,Romania,ROU,1992,97.0,99.0,99.0,Europe
+1475,Romania,ROU,2002,97.0,98.0,98.0,Europe
+1476,Romania,ROU,2011,99.0,99.0,99.0,Europe
+1477,Romania,ROU,2021,99.0,100.0,100.0,Europe
+1479,Russia,RUS,2002,99.0,100.0,100.0,Europe
+1480,Russia,RUS,2010,100.0,100.0,100.0,Europe
+1481,Russia,RUS,2021,100.0,100.0,100.0,Europe
+1483,Rwanda,RWA,1991,58.0,84.0,86.0,Africa
+1484,Rwanda,RWA,2000,65.0,79.0,77.0,Africa
+1485,Rwanda,RWA,2005,71.0,72.72,68.21,Africa
+1486,Rwanda,RWA,2010,71.0,80.31,80.06,Africa
+1487,Rwanda,RWA,2012,68.0,81.0,83.0,Africa
+1488,Rwanda,RWA,2014,71.0,84.0,86.0,Africa
+1489,Rwanda,RWA,2015,71.0,87.92002,89.17011,Africa
+1490,Rwanda,RWA,2018,73.0,84.0,89.0,Africa
+1491,Rwanda,RWA,2020,80.05086,90.36046,92.69652,Africa
+1492,Rwanda,RWA,2022,79.0,88.0,92.0,Africa
+1493,Saint Helena,SHN,1998,97.0,99.0,100.0,Africa
+1497,Samoa,WSM,1991,98.0,99.0,99.0,Oceania
+1498,Samoa,WSM,2011,99.0,99.0,99.0,Oceania
+1499,Samoa,WSM,2016,99.0,100.0,100.0,Oceania
+1500,Samoa,WSM,2019,97.99026,98.54096,99.55731,Oceania
+1501,San Marino,SMR,2022,100.0,100.0,100.0,Europe
+1503,Sao Tome and Principe,STP,1991,73.0,96.0,92.0,Africa
+1504,Sao Tome and Principe,STP,2001,85.0,96.0,95.0,Africa
+1505,Sao Tome and Principe,STP,2012,90.0,97.0,96.0,Africa
+1506,Sao Tome and Principe,STP,2014,86.21923000000001,96.0,100.0,Africa
+1507,Sao Tome and Principe,STP,2019,87.43846,95.85022,95.07206,Africa
+1508,Saudi Arabia,SAU,1992,71.0,94.0,81.0,Asia
+1509,Saudi Arabia,SAU,2000,79.0,98.0,94.0,Asia
+1510,Saudi Arabia,SAU,2004,83.0,97.0,95.0,Asia
+1511,Saudi Arabia,SAU,2013,94.0,99.0,99.0,Asia
+1512,Saudi Arabia,SAU,2017,95.0,99.0,99.0,Asia
+1513,Saudi Arabia,SAU,2020,98.0,100.0,99.0,Asia
+1515,Senegal,SEN,2002,39.0,58.0,41.0,Africa
+1516,Senegal,SEN,2005,46.60591,57.43,34.01,Africa
+1517,Senegal,SEN,2006,42.0,58.0,45.0,Africa
+1518,Senegal,SEN,2009,48.0,72.0,55.0,Africa
+1519,Senegal,SEN,2011,52.0,74.0,59.0,Africa
+1520,Senegal,SEN,2013,44.0,63.0,51.0,Africa
+1521,Senegal,SEN,2014,46.60591,63.45,51.06,Africa
+1522,Senegal,SEN,2015,43.59273,65.78748,56.87536,Africa
+1523,Senegal,SEN,2016,46.09964,69.407,59.88586,Africa
+1524,Senegal,SEN,2017,52.0,76.0,64.0,Africa
+1525,Senegal,SEN,2018,46.60591,66.22319,65.68582,Africa
+1526,Senegal,SEN,2019,46.83367,68.82227,64.02553,Africa
+1527,Senegal,SEN,2023,50.35582,69.2685,65.59709,Africa
+1528,Serbia,SRB,2003,96.0,99.0,99.0,Europe
+1529,Serbia,SRB,2005,98.5,99.5,99.63,Europe
+1530,Serbia,SRB,2011,98.0,99.0,99.0,Europe
+1531,Serbia,SRB,2014,98.5,99.5,99.83,Europe
+1532,Serbia,SRB,2016,99.0,100.0,100.0,Europe
+1533,Serbia,SRB,2019,99.0,100.0,100.0,Europe
+1535,Seychelles,SYC,1994,88.0,98.0,99.0,Africa
+1536,Seychelles,SYC,2002,92.0,99.0,99.0,Africa
+1537,Seychelles,SYC,2010,94.0,99.0,99.0,Africa
+1538,Sierra Leone,SLE,2004,35.0,60.0,37.0,Africa
+1539,Sierra Leone,SLE,2005,43.57778,78.1976,37.15,Africa
+1540,Sierra Leone,SLE,2008,43.57778,73.58,41.3,Africa
+1541,Sierra Leone,SLE,2010,43.57778,78.1976,49.46,Africa
+1542,Sierra Leone,SLE,2013,43.57778,79.69,57.34,Africa
+1543,Sierra Leone,SLE,2017,44.83318,78.74271,68.66314,Africa
+1544,Sierra Leone,SLE,2019,43.57778,78.1976,67.86192,Africa
+1546,Singapore,SGP,1990,89.0,99.0,99.0,Asia
+1547,Singapore,SGP,2000,93.0,99.0,100.0,Asia
+1548,Singapore,SGP,2010,96.0,100.0,100.0,Asia
+1549,Singapore,SGP,2011,96.0,100.0,100.0,Asia
+1550,Singapore,SGP,2012,96.0,100.0,100.0,Asia
+1551,Singapore,SGP,2013,97.0,100.0,100.0,Asia
+1552,Singapore,SGP,2014,97.0,100.0,100.0,Asia
+1553,Singapore,SGP,2015,97.0,100.0,100.0,Asia
+1554,Singapore,SGP,2016,97.0,100.0,100.0,Asia
+1555,Singapore,SGP,2017,97.0,100.0,100.0,Asia
+1556,Singapore,SGP,2018,97.0,100.0,100.0,Asia
+1557,Singapore,SGP,2019,97.0,100.0,100.0,Asia
+1558,Singapore,SGP,2020,97.0,100.0,100.0,Asia
+1559,Singapore,SGP,2021,98.0,100.0,100.0,Asia
+1560,Slovenia,SVN,1991,100.0,100.0,100.0,Europe
+1562,Somalia,SOM,2006,54.0,76.0,23.79,Africa
+1563,Somalia,SOM,2022,54.0,76.0,65.0,Africa
+1565,South Africa,ZAF,1996,82.0,93.0,94.0,Africa
+1566,South Africa,ZAF,2007,89.0,97.0,98.0,Africa
+1567,South Africa,ZAF,2009,93.0,98.0,99.0,Africa
+1568,South Africa,ZAF,2010,93.0,98.0,99.0,Africa
+1569,South Africa,ZAF,2011,93.0,98.0,99.0,Africa
+1570,South Africa,ZAF,2012,94.0,98.0,99.0,Africa
+1571,South Africa,ZAF,2014,94.0,99.0,99.0,Africa
+1572,South Africa,ZAF,2015,94.0,99.0,99.0,Africa
+1573,South Africa,ZAF,2016,91.73724,95.83106,97.71958,Africa
+1574,South Africa,ZAF,2017,87.0,94.0,97.0,Africa
+1575,South Africa,ZAF,2019,95.0,98.0,99.0,Africa
+1576,South Africa,ZAF,2021,90.0,96.0,97.0,Africa
+1592,South Asia (WB),WB_SA,1990,45.35921,68.20921,45.63503,Unknown
+1593,South Asia (WB),WB_SA,1991,46.08564,68.92892,47.24611,Unknown
+1594,South Asia (WB),WB_SA,1992,47.08633,70.42248,48.73938,Unknown
+1595,South Asia (WB),WB_SA,1993,48.08146,71.8677,50.23563,Unknown
+1596,South Asia (WB),WB_SA,1994,48.84938,72.58117,51.90192,Unknown
+1597,South Asia (WB),WB_SA,1995,49.64049,73.29805,53.54513,Unknown
+1598,South Asia (WB),WB_SA,1996,50.4492,74.01736,55.14931,Unknown
+1599,South Asia (WB),WB_SA,1997,51.26017,74.6834,56.55587,Unknown
+1600,South Asia (WB),WB_SA,1998,56.07956,78.93805,59.33065,Unknown
+1601,South Asia (WB),WB_SA,1999,56.87631,79.58144,61.19646,Unknown
+1602,South Asia (WB),WB_SA,2000,57.65058,80.11587,62.95541,Unknown
+1603,South Asia (WB),WB_SA,2001,58.41306,80.55457,64.61875,Unknown
+1604,South Asia (WB),WB_SA,2002,59.20313,81.07521,66.302,Unknown
+1605,South Asia (WB),WB_SA,2003,60.09578,82.17898,67.5551,Unknown
+1606,South Asia (WB),WB_SA,2004,60.87617,82.60598,69.19014,Unknown
+1607,South Asia (WB),WB_SA,2005,60.67367,84.34488,69.3995,Unknown
+1608,South Asia (WB),WB_SA,2006,60.84876,83.2914,70.5399,Unknown
+1609,South Asia (WB),WB_SA,2007,61.68392,83.58977,72.24752,Unknown
+1610,South Asia (WB),WB_SA,2008,62.5963,84.51249,73.95381,Unknown
+1611,South Asia (WB),WB_SA,2009,63.45801,85.06028,75.67667,Unknown
+1612,South Asia (WB),WB_SA,2010,66.02896,86.65498,77.2101,Unknown
+1613,South Asia (WB),WB_SA,2011,66.62986,86.86274,78.52292,Unknown
+1614,South Asia (WB),WB_SA,2012,66.67659,87.20437,79.44468,Unknown
+1615,South Asia (WB),WB_SA,2013,67.70576,88.39692,81.3398,Unknown
+1616,South Asia (WB),WB_SA,2014,68.45516,88.77747,82.62181,Unknown
+1617,South Asia (WB),WB_SA,2015,69.78215,89.4431,84.15232,Unknown
+1618,South Asia (WB),WB_SA,2016,71.10578,90.26568,85.64712,Unknown
+1619,South Asia (WB),WB_SA,2017,71.66783,90.72693,86.29461,Unknown
+1620,South Asia (WB),WB_SA,2018,72.19206,90.6786,86.08996,Unknown
+1621,South Asia (WB),WB_SA,2019,71.96603,93.54365,88.6587,Unknown
+1622,South Asia (WB),WB_SA,2020,72.68319,93.79383,89.36649,Unknown
+1623,South Asia (WB),WB_SA,2021,73.47901,94.11137,90.07337,Unknown
+1624,South Asia (WB),WB_SA,2022,74.26527,94.38901,90.81525,Unknown
+1625,South Asia (WB),WB_SA,2023,75.00885,94.64723,91.47357,Unknown
+1626,"Korea, Rep.",KOR,2008,98.0,100.0,100.0,Asia
+1627,South Sudan,SSD,2008,27.0,44.0,30.0,Africa
+1628,South Sudan,SSD,2010,27.0,44.0,24.87,Africa
+1630,Spain,ESP,1991,96.0,100.0,100.0,Europe
+1631,Spain,ESP,2004,97.0,100.0,100.0,Europe
+1632,Spain,ESP,2005,98.0,100.0,100.0,Europe
+1633,Spain,ESP,2006,98.0,100.0,99.0,Europe
+1634,Spain,ESP,2007,98.0,100.0,100.0,Europe
+1635,Spain,ESP,2008,98.0,100.0,100.0,Europe
+1636,Spain,ESP,2009,98.0,100.0,100.0,Europe
+1637,Spain,ESP,2010,98.0,100.0,100.0,Europe
+1638,Spain,ESP,2011,98.0,100.0,100.0,Europe
+1639,Spain,ESP,2012,98.0,100.0,100.0,Europe
+1640,Spain,ESP,2013,98.0,100.0,100.0,Europe
+1641,Spain,ESP,2014,98.0,100.0,100.0,Europe
+1642,Spain,ESP,2015,98.0,100.0,100.0,Europe
+1643,Spain,ESP,2016,98.0,100.0,100.0,Europe
+1644,Spain,ESP,2018,98.0,100.0,100.0,Europe
+1645,Spain,ESP,2020,99.0,99.0,100.0,Europe
+1646,Spain,ESP,2021,100.0,100.0,100.0,Europe
+1648,Sri Lanka,LKA,2001,91.0,95.0,96.0,Asia
+1649,Sri Lanka,LKA,2006,91.0,97.0,98.0,Asia
+1650,Sri Lanka,LKA,2008,91.0,97.0,99.0,Asia
+1651,Sri Lanka,LKA,2010,91.0,98.0,99.0,Asia
+1652,Sri Lanka,LKA,2016,92.0,98.0,99.0,Asia
+1653,Sri Lanka,LKA,2017,92.0,99.0,99.0,Asia
+1654,Sri Lanka,LKA,2018,92.0,99.0,99.0,Asia
+1655,Sri Lanka,LKA,2019,92.0,99.0,99.0,Asia
+1656,Sri Lanka,LKA,2020,92.0,99.0,99.0,Asia
+1657,Sri Lanka,LKA,2021,92.0,99.0,99.0,Asia
+1658,Sri Lanka,LKA,2022,92.0,98.0,99.0,Asia
+1659,Sri Lanka,LKA,2023,93.0,99.0,99.0,Asia
+1666,Sub-Saharan Africa (SDG),NAN,1990,52.11274,72.29014,58.32958,Unknown
+1667,Sub-Saharan Africa (SDG),NAN,1991,52.47592,72.2987,58.80754,Unknown
+1668,Sub-Saharan Africa (SDG),NAN,1992,52.97165,72.05907,58.99608,Unknown
+1669,Sub-Saharan Africa (SDG),NAN,1993,53.5766,72.08115,59.63437,Unknown
+1670,Sub-Saharan Africa (SDG),NAN,1994,54.20362,72.18253,60.30622,Unknown
+1671,Sub-Saharan Africa (SDG),NAN,1995,54.63169,71.97712,60.54249,Unknown
+1672,Sub-Saharan Africa (SDG),NAN,1996,55.26828,71.98382,61.27053,Unknown
+1673,Sub-Saharan Africa (SDG),NAN,1997,56.09558,72.15557,62.15856,Unknown
+1674,Sub-Saharan Africa (SDG),NAN,1998,56.75086,72.20642,62.15919,Unknown
+1675,Sub-Saharan Africa (SDG),NAN,1999,57.59484,72.93401,62.95219,Unknown
+1676,Sub-Saharan Africa (SDG),NAN,2000,56.3906,71.98056,60.39209,Unknown
+1677,Sub-Saharan Africa (SDG),NAN,2001,57.14965,72.22311,61.33031,Unknown
+1678,Sub-Saharan Africa (SDG),NAN,2002,57.85295,74.55391,61.69737,Unknown
+1679,Sub-Saharan Africa (SDG),NAN,2003,58.36514,74.41884,62.31926,Unknown
+1680,Sub-Saharan Africa (SDG),NAN,2004,59.04088,74.9079,63.03124,Unknown
+1681,Sub-Saharan Africa (SDG),NAN,2005,58.71344,74.3745,62.67028,Unknown
+1682,Sub-Saharan Africa (SDG),NAN,2006,58.41726,74.48927,62.25977,Unknown
+1683,Sub-Saharan Africa (SDG),NAN,2007,58.17579,74.51744,62.46845,Unknown
+1684,Sub-Saharan Africa (SDG),NAN,2008,58.48229,74.663,62.84819,Unknown
+1685,Sub-Saharan Africa (SDG),NAN,2009,58.94138,75.04334,63.27447,Unknown
+1686,Sub-Saharan Africa (SDG),NAN,2010,59.61513,75.64068,64.61997,Unknown
+1687,Sub-Saharan Africa (SDG),NAN,2011,61.13006,76.85467,67.16404,Unknown
+1688,Sub-Saharan Africa (SDG),NAN,2012,62.3788,78.12264,68.71044,Unknown
+1689,Sub-Saharan Africa (SDG),NAN,2013,63.23391,78.90765,69.77118,Unknown
+1690,Sub-Saharan Africa (SDG),NAN,2014,63.92325,79.18538,70.63868,Unknown
+1691,Sub-Saharan Africa (SDG),NAN,2015,64.52015,79.54214,71.49852,Unknown
+1692,Sub-Saharan Africa (SDG),NAN,2016,65.10612,79.74457,72.37485,Unknown
+1693,Sub-Saharan Africa (SDG),NAN,2017,65.44503,80.03684,73.19637,Unknown
+1694,Sub-Saharan Africa (SDG),NAN,2018,67.06734,80.90309,74.63522,Unknown
+1695,Sub-Saharan Africa (SDG),NAN,2019,67.71821,80.98639,74.99446,Unknown
+1696,Sub-Saharan Africa (SDG),NAN,2020,67.9072,81.04912,75.18506,Unknown
+1697,Sub-Saharan Africa (SDG),NAN,2021,67.89861,81.16229,75.56274,Unknown
+1698,Sub-Saharan Africa (SDG),NAN,2022,68.2313,81.32142,75.94742,Unknown
+1699,Sub-Saharan Africa (SDG),NAN,2023,68.5022,81.43321,76.2435,Unknown
+1705,Sub-Saharan Africa (WB),WB_SSA,1990,52.30686,72.71775,58.56817,Unknown
+1706,Sub-Saharan Africa (WB),WB_SSA,1991,52.65164,72.7188,59.02214,Unknown
+1707,Sub-Saharan Africa (WB),WB_SSA,1992,53.12544,72.48352,59.19959,Unknown
+1708,Sub-Saharan Africa (WB),WB_SSA,1993,53.7068,72.50194,59.81377,Unknown
+1709,Sub-Saharan Africa (WB),WB_SSA,1994,54.30921,72.60356,60.45989,Unknown
+1710,Sub-Saharan Africa (WB),WB_SSA,1995,54.72155,72.41475,60.68785,Unknown
+1711,Sub-Saharan Africa (WB),WB_SSA,1996,55.37812,72.45479,61.44891,Unknown
+1712,Sub-Saharan Africa (WB),WB_SSA,1997,56.21824,72.65162,62.3643,Unknown
+1713,Sub-Saharan Africa (WB),WB_SSA,1998,56.89161,72.72885,62.42521,Unknown
+1714,Sub-Saharan Africa (WB),WB_SSA,1999,57.74526,73.44743,63.24683,Unknown
+1715,Sub-Saharan Africa (WB),WB_SSA,2000,56.62755,72.55322,60.84378,Unknown
+1716,Sub-Saharan Africa (WB),WB_SSA,2001,57.40014,72.80689,61.80151,Unknown
+1717,Sub-Saharan Africa (WB),WB_SSA,2002,58.11591,75.05337,62.20535,Unknown
+1718,Sub-Saharan Africa (WB),WB_SSA,2003,58.6459,74.9335,62.84995,Unknown
+1719,Sub-Saharan Africa (WB),WB_SSA,2004,59.33332,75.41172,63.58071,Unknown
+1720,Sub-Saharan Africa (WB),WB_SSA,2005,59.05679,74.91303,63.28228,Unknown
+1721,Sub-Saharan Africa (WB),WB_SSA,2006,58.16811,74.18462,62.1581,Unknown
+1722,Sub-Saharan Africa (WB),WB_SSA,2007,57.96338,74.22833,62.4056,Unknown
+1723,Sub-Saharan Africa (WB),WB_SSA,2008,58.28565,74.385,62.81743,Unknown
+1724,Sub-Saharan Africa (WB),WB_SSA,2009,58.75711,74.77022,63.27435,Unknown
+1725,Sub-Saharan Africa (WB),WB_SSA,2010,59.43254,75.36194,64.61118,Unknown
+1726,Sub-Saharan Africa (WB),WB_SSA,2011,60.91714,76.54916,67.10008,Unknown
+1727,Sub-Saharan Africa (WB),WB_SSA,2012,62.14601,77.78892,68.62974,Unknown
+1728,Sub-Saharan Africa (WB),WB_SSA,2013,62.99641,78.56353,69.69256,Unknown
+1729,Sub-Saharan Africa (WB),WB_SSA,2014,63.68724,78.85027,70.56996,Unknown
+1730,Sub-Saharan Africa (WB),WB_SSA,2015,64.28751,79.20958,71.43871,Unknown
+1731,Sub-Saharan Africa (WB),WB_SSA,2016,64.87826,79.42151,72.32338,Unknown
+1732,Sub-Saharan Africa (WB),WB_SSA,2017,65.2303,79.71815,73.15344,Unknown
+1733,Sub-Saharan Africa (WB),WB_SSA,2018,66.81657,80.56685,74.57623,Unknown
+1734,Sub-Saharan Africa (WB),WB_SSA,2019,67.44165,80.64873,74.9221,Unknown
+1735,Sub-Saharan Africa (WB),WB_SSA,2020,67.62379,80.71279,75.10625,Unknown
+1736,Sub-Saharan Africa (WB),WB_SSA,2021,67.61568,80.82516,75.47069,Unknown
+1737,Sub-Saharan Africa (WB),WB_SSA,2022,67.93573,80.98119,75.84205,Unknown
+1738,Sub-Saharan Africa (WB),WB_SSA,2023,68.19624,81.09069,76.12796,Unknown
+1739,Sudan,SDN,2000,61.0,86.0,72.0,Africa
+1740,Sudan,SDN,2008,54.0,69.0,63.0,Africa
+1741,Sudan,SDN,2010,57.5,77.5,64.81,Africa
+1742,Sudan,SDN,2014,57.5,77.5,100.0,Africa
+1743,Suriname,SUR,2004,90.0,96.0,94.0,South America
+1744,Suriname,SUR,2006,94.0,98.0,94.92,South America
+1745,Suriname,SUR,2008,95.0,99.0,99.0,South America
+1746,Suriname,SUR,2010,95.0,98.0,99.0,South America
+1747,Suriname,SUR,2012,93.0,98.0,97.0,South America
+1748,Suriname,SUR,2018,94.0,97.44166,97.9577,South America
+1750,Syria,SYR,2002,83.0,97.0,93.0,Asia
+1751,Syria,SYR,2004,81.0,95.0,90.0,Asia
+1752,Syria,SYR,2006,83.0,97.0,89.05,Asia
+1753,Syria,SYR,2021,94.0,98.0,98.0,Asia
+1755,Tajikistan,TJK,2000,99.0,100.0,100.0,Asia
+1756,Tajikistan,TJK,2012,99.0,100.0,100.0,Asia
+1757,Tajikistan,TJK,2017,99.0,100.0,96.42241,Asia
+1759,Tanzania,TZA,2002,69.0,81.0,76.0,Africa
+1760,Tanzania,TZA,2012,78.0,87.0,85.0,Africa
+1761,Tanzania,TZA,2015,78.0,87.0,85.0,Africa
+1762,Tanzania,TZA,2022,78.0,88.81121,85.12921,Africa
+1764,Thailand,THA,2000,93.0,98.0,98.0,Asia
+1765,Thailand,THA,2005,94.0,98.0,98.0,Asia
+1766,Thailand,THA,2010,96.0,97.0,97.0,Asia
+1767,Thailand,THA,2013,94.0,98.0,99.0,Asia
+1768,Thailand,THA,2015,93.0,98.0,98.0,Asia
+1769,Thailand,THA,2016,91.9814,97.36126,97.63726,Asia
+1770,Thailand,THA,2018,94.0,98.0,99.0,Asia
+1771,Thailand,THA,2019,91.26915,98.46694,98.57724,Asia
+1772,Thailand,THA,2022,91.09987,97.94499,98.42796,Asia
+1773,Togo,TGO,2000,53.0,84.0,64.0,Africa
+1774,Togo,TGO,2006,57.0,85.0,68.0,Africa
+1775,Togo,TGO,2009,57.0,88.0,75.0,Africa
+1776,Togo,TGO,2010,60.0,88.61,51.42,Africa
+1777,Togo,TGO,2011,60.0,87.0,73.0,Africa
+1778,Togo,TGO,2014,60.0,88.61,67.68,Africa
+1779,Togo,TGO,2015,64.0,90.0,78.0,Africa
+1780,Togo,TGO,2017,60.0,89.43568,74.7365,Africa
+1781,Togo,TGO,2019,67.0,92.0,84.0,Africa
+1782,Togo,TGO,2022,72.59589,93.32553,87.65002,Africa
+1784,Tonga,TON,1996,99.0,99.0,99.0,Oceania
+1785,Tonga,TON,2006,99.0,99.0,100.0,Oceania
+1786,Tonga,TON,2011,99.0,99.0,100.0,Oceania
+1787,Tonga,TON,2016,97.0,98.0,98.0,Oceania
+1788,Tonga,TON,2019,91.05162,99.91556,99.87335,Oceania
+1790,Trinidad and Tobago,TTO,1990,97.0,99.0,99.0,North America
+1791,Trinidad and Tobago,TTO,2006,97.0,94.025,99.18,North America
+1792,Trinidad and Tobago,TTO,2022,97.0,89.05,99.7281,North America
+1794,Tunisia,TUN,2004,74.0,96.0,92.0,Africa
+1795,Tunisia,TUN,2007,77.0,98.0,95.0,Africa
+1796,Tunisia,TUN,2008,78.0,98.0,95.0,Africa
+1797,Tunisia,TUN,2010,79.0,98.0,96.0,Africa
+1798,Tunisia,TUN,2011,80.0,98.0,96.0,Africa
+1799,Tunisia,TUN,2012,80.0,98.0,96.0,Africa
+1800,Tunisia,TUN,2014,79.0,97.0,96.0,Africa
+1801,Tunisia,TUN,2018,79.47511,98.38471,97.53666,Africa
+1802,Tunisia,TUN,2019,81.0,97.0,97.0,Africa
+1803,Tunisia,TUN,2021,83.68263,98.83691,99.05225,Africa
+1804,Tunisia,TUN,2023,86.24682,98.1943,98.12705,Africa
+1808,Turkey,TUR,1990,79.0,97.0,88.0,Asia
+1809,Turkey,TUR,2004,87.0,98.0,93.0,Asia
+1810,Turkey,TUR,2005,88.0,98.0,94.0,Asia
+1811,Turkey,TUR,2006,88.0,98.0,94.0,Asia
+1812,Turkey,TUR,2007,89.0,99.0,94.0,Asia
+1813,Turkey,TUR,2009,91.0,99.0,97.0,Asia
+1814,Turkey,TUR,2010,93.0,99.0,97.0,Asia
+1815,Turkey,TUR,2011,94.0,99.0,98.0,Asia
+1816,Turkey,TUR,2012,95.0,100.0,98.0,Asia
+1817,Turkey,TUR,2013,95.0,100.0,99.0,Asia
+1818,Turkey,TUR,2014,95.0,100.0,99.0,Asia
+1819,Turkey,TUR,2015,96.0,100.0,99.0,Asia
+1820,Turkey,TUR,2016,96.0,100.0,99.0,Asia
+1821,Turkey,TUR,2017,96.0,100.0,100.0,Asia
+1822,Turkey,TUR,2018,94.5,100.0,98.8,Asia
+1823,Turkey,TUR,2019,97.0,100.0,100.0,Asia
+1824,Turkey,TUR,2021,97.0,100.0,100.0,Asia
+1825,Turkey,TUR,2022,94.5,92.57,91.87,Asia
+1826,Turkmenistan,TKM,1995,99.0,100.0,100.0,Asia
+1827,Turkmenistan,TKM,2015,99.0,100.0,99.83259,Asia
+1828,Turkmenistan,TKM,2019,99.0,100.0,99.98405,Asia
+1831,Uganda,UGA,1991,56.0,77.0,63.0,Africa
+1832,Uganda,UGA,2002,68.0,86.0,76.0,Africa
+1833,Uganda,UGA,2006,71.0,87.0,81.0,Africa
+1834,Uganda,UGA,2010,73.0,90.0,85.0,Africa
+1835,Uganda,UGA,2012,70.0,86.0,82.0,Africa
+1836,Uganda,UGA,2016,69.10132,81.41776,78.18981,Africa
+1837,Ukraine,UKR,2001,99.0,100.0,100.0,Europe
+1838,Ukraine,UKR,2005,99.0,100.0,100.0,Europe
+1841,United Arab Emirates,ARE,2005,90.0,94.0,97.0,Asia
+1842,United Arab Emirates,ARE,2019,98.0,98.0,99.0,Asia
+1843,United Arab Emirates,ARE,2021,98.0,100.0,100.0,Asia
+1844,United Arab Emirates,ARE,2022,98.0,100.0,100.0,Asia
+1845,United Arab Emirates,ARE,2023,98.0,100.0,100.0,Asia
+1860,Upper-middle-income countries,OWID_UMC,1990,81.04114,95.47237,91.73029,Unknown
+1861,Upper-middle-income countries,OWID_UMC,1991,81.58651,95.69874,92.20113,Unknown
+1862,Upper-middle-income countries,OWID_UMC,1992,82.15758,95.88485,92.61763,Unknown
+1863,Upper-middle-income countries,OWID_UMC,1993,82.6979,96.0724,93.00922,Unknown
+1864,Upper-middle-income countries,OWID_UMC,1994,83.23142,96.25916,93.42463,Unknown
+1865,Upper-middle-income countries,OWID_UMC,1995,83.80124,96.46448,93.88871,Unknown
+1866,Upper-middle-income countries,OWID_UMC,1996,84.31269,96.55877,94.25958,Unknown
+1867,Upper-middle-income countries,OWID_UMC,1997,88.7168,97.60968,96.68306,Unknown
+1868,Upper-middle-income countries,OWID_UMC,1998,89.1177,97.6549,96.80286,Unknown
+1869,Upper-middle-income countries,OWID_UMC,1999,89.47645,97.70646,96.97013,Unknown
+1870,Upper-middle-income countries,OWID_UMC,2000,89.87667,97.79391,97.0581,Unknown
+1871,Upper-middle-income countries,OWID_UMC,2001,90.19642,97.85461,97.19832,Unknown
+1872,Upper-middle-income countries,OWID_UMC,2002,90.54139,97.99065,97.38526,Unknown
+1873,Upper-middle-income countries,OWID_UMC,2003,90.98183,98.2334,97.6757,Unknown
+1874,Upper-middle-income countries,OWID_UMC,2004,91.3237,98.30662,97.84007,Unknown
+1875,Upper-middle-income countries,OWID_UMC,2005,91.58416,98.38385,97.96663,Unknown
+1876,Upper-middle-income countries,OWID_UMC,2006,91.86817,98.24177,97.81661,Unknown
+1877,Upper-middle-income countries,OWID_UMC,2007,92.87729,98.41625,98.09707,Unknown
+1878,Upper-middle-income countries,OWID_UMC,2008,93.30886,98.77105,98.53875,Unknown
+1879,Upper-middle-income countries,OWID_UMC,2009,93.40503,98.41689,98.16295,Unknown
+1880,Upper-middle-income countries,OWID_UMC,2010,93.60919,98.39964,98.20577,Unknown
+1881,Upper-middle-income countries,OWID_UMC,2011,93.75011,98.40447,98.20221,Unknown
+1882,Upper-middle-income countries,OWID_UMC,2012,93.99739,98.44543,98.25984,Unknown
+1883,Upper-middle-income countries,OWID_UMC,2013,94.06516,98.41508,98.26575,Unknown
+1884,Upper-middle-income countries,OWID_UMC,2014,94.41684,98.53498,98.37738,Unknown
+1885,Upper-middle-income countries,OWID_UMC,2015,94.53935,98.51003,98.35668,Unknown
+1886,Upper-middle-income countries,OWID_UMC,2016,94.76116,98.51744,98.38106,Unknown
+1887,Upper-middle-income countries,OWID_UMC,2017,94.77168,98.37493,98.27023,Unknown
+1888,Upper-middle-income countries,OWID_UMC,2018,94.92602,98.38033,98.28093,Unknown
+1889,Upper-middle-income countries,OWID_UMC,2019,95.21391,98.49624,98.39383,Unknown
+1890,Upper-middle-income countries,OWID_UMC,2020,95.32048,98.49807,98.40296,Unknown
+1891,Upper-middle-income countries,OWID_UMC,2021,95.35308,98.46274,98.39409,Unknown
+1892,Upper-middle-income countries,OWID_UMC,2022,95.49537,98.46457,98.40409,Unknown
+1893,Upper-middle-income countries,OWID_UMC,2023,95.61952,98.43889,98.39037,Unknown
+1896,Uruguay,URY,1996,97.0,98.0,99.0,South America
+1897,Uruguay,URY,2006,98.0,98.0,99.0,South America
+1898,Uruguay,URY,2007,98.0,98.0,99.0,South America
+1899,Uruguay,URY,2008,98.0,98.6,99.2,South America
+1900,Uruguay,URY,2009,98.0,98.6,99.3,South America
+1901,Uruguay,URY,2010,98.0,98.4,99.2,South America
+1902,Uruguay,URY,2011,98.0,98.6,99.1,South America
+1903,Uruguay,URY,2012,98.0,98.6,99.3,South America
+1904,Uruguay,URY,2013,98.0,98.6,99.3,South America
+1905,Uruguay,URY,2014,98.0,98.3,99.4,South America
+1906,Uruguay,URY,2015,99.0,98.6,99.2,South America
+1907,Uruguay,URY,2016,99.0,98.9,99.4,South America
+1908,Uruguay,URY,2017,99.0,98.6,99.3,South America
+1909,Uruguay,URY,2018,99.0,98.6,99.2,South America
+1910,Uruguay,URY,2019,99.0,98.7,99.3,South America
+1911,Uruguay,URY,2021,98.0,99.1,99.2,South America
+1912,Uruguay,URY,2022,99.0,98.9,99.4,South America
+1913,Uruguay,URY,2023,98.0,98.7,99.4,South America
+1914,Uzbekistan,UZB,2000,99.0,100.0,100.0,Asia
+1915,Uzbekistan,UZB,2006,100.0,100.0,100.0,Asia
+1916,Uzbekistan,UZB,2013,100.0,100.0,100.0,Asia
+1917,Uzbekistan,UZB,2014,100.0,100.0,100.0,Asia
+1918,Uzbekistan,UZB,2015,100.0,100.0,100.0,Asia
+1919,Uzbekistan,UZB,2016,100.0,100.0,100.0,Asia
+1920,Uzbekistan,UZB,2018,100.0,100.0,100.0,Asia
+1921,Uzbekistan,UZB,2019,100.0,100.0,100.0,Asia
+1922,Uzbekistan,UZB,2021,100.0,100.0,100.0,Asia
+1923,Uzbekistan,UZB,2022,100.0,100.0,100.0,Asia
+1925,Vanuatu,VUT,1999,74.0,93.36447,94.51224,Oceania
+1926,Vanuatu,VUT,2023,87.96032,93.36447,94.51224,Oceania
+1928,Venezuela,VEN,1990,90.0,95.0,96.0,South America
+1929,Venezuela,VEN,2000,95.0,96.9,98.2,South America
+1930,Venezuela,VEN,2001,93.0,97.0,98.3,South America
+1931,Venezuela,VEN,2002,95.0,97.2,98.4,South America
+1932,Venezuela,VEN,2003,95.0,97.2,98.5,South America
+1933,Venezuela,VEN,2004,95.0,97.7,98.6,South America
+1934,Venezuela,VEN,2005,95.0,97.6,98.5,South America
+1935,Venezuela,VEN,2006,95.0,97.8,98.8,South America
+1936,Venezuela,VEN,2007,95.0,98.0,98.8,South America
+1937,Venezuela,VEN,2008,95.0,98.1,98.9,South America
+1938,Venezuela,VEN,2009,96.0,98.3,98.8,South America
+1939,Venezuela,VEN,2010,95.0,98.1,98.8,South America
+1940,Venezuela,VEN,2011,95.0,98.3,99.0,South America
+1941,Venezuela,VEN,2012,95.0,98.6,99.1,South America
+1942,Venezuela,VEN,2013,95.0,98.5,98.9,South America
+1943,Venezuela,VEN,2014,95.0,98.6,99.2,South America
+1944,Venezuela,VEN,2015,97.0,99.0,99.0,South America
+1945,Venezuela,VEN,2016,97.0,98.0,99.0,South America
+1948,Vietnam,VNM,1999,90.0,95.0,94.0,Asia
+1949,Vietnam,VNM,2000,90.0,96.0,94.0,Asia
+1950,Vietnam,VNM,2006,94.0,97.24076,100.0,Asia
+1951,Vietnam,VNM,2009,94.0,97.0,97.0,Asia
+1952,Vietnam,VNM,2014,94.0,97.24076,98.81,Asia
+1953,Vietnam,VNM,2019,96.0,99.0,99.0,Asia
+1954,Vietnam,VNM,2020,94.0,97.48152,98.96916,Asia
+1955,Vietnam,VNM,2022,96.0,99.0,99.0,Asia
+1971,World,OWID_WRL,1990,74.90702,87.31748,78.86351,Unknown
+1972,World,OWID_WRL,1991,75.28651,87.43884,79.24219,Unknown
+1973,World,OWID_WRL,1992,75.69432,87.67215,79.55118,Unknown
+1974,World,OWID_WRL,1993,76.10245,87.92209,79.79938,Unknown
+1975,World,OWID_WRL,1994,76.50147,88.03336,80.19295,Unknown
+1976,World,OWID_WRL,1995,76.91185,88.14821,80.59619,Unknown
+1977,World,OWID_WRL,1996,77.29632,88.23841,80.9904,Unknown
+1978,World,OWID_WRL,1997,79.28844,88.7176,82.21442,Unknown
+1979,World,OWID_WRL,1998,80.4687,89.70054,82.80887,Unknown
+1980,World,OWID_WRL,1999,80.806,89.85753,83.27845,Unknown
+1981,World,OWID_WRL,2000,80.97923,89.84021,83.30813,Unknown
+1982,World,OWID_WRL,2001,81.28601,89.94985,83.82793,Unknown
+1983,World,OWID_WRL,2002,81.64019,90.38558,84.33525,Unknown
+1984,World,OWID_WRL,2003,82.11429,90.82547,84.83368,Unknown
+1985,World,OWID_WRL,2004,82.44728,90.99728,85.37423,Unknown
+1986,World,OWID_WRL,2005,82.45476,91.38889,85.40587,Unknown
+1987,World,OWID_WRL,2006,82.42529,90.91807,85.46435,Unknown
+1988,World,OWID_WRL,2007,83.01185,91.08644,86.00191,Unknown
+1989,World,OWID_WRL,2008,83.38555,91.41756,86.55271,Unknown
+1990,World,OWID_WRL,2009,83.60871,91.40515,86.77014,Unknown
+1991,World,OWID_WRL,2010,84.2272,91.80122,87.23128,Unknown
+1992,World,OWID_WRL,2011,84.41082,91.86451,87.70053,Unknown
+1993,World,OWID_WRL,2012,84.60142,92.09037,88.10454,Unknown
+1994,World,OWID_WRL,2013,84.90313,92.42617,88.67801,Unknown
+1995,World,OWID_WRL,2014,85.28642,92.55024,89.10535,Unknown
+1996,World,OWID_WRL,2015,85.67891,92.69437,89.52198,Unknown
+1997,World,OWID_WRL,2016,86.00014,92.76739,89.83617,Unknown
+1998,World,OWID_WRL,2017,86.17703,92.85626,90.04203,Unknown
+1999,World,OWID_WRL,2018,86.43751,92.88166,90.12206,Unknown
+2000,World,OWID_WRL,2019,86.54794,93.74094,90.9163,Unknown
+2001,World,OWID_WRL,2020,86.74748,93.77812,91.07546,Unknown
+2002,World,OWID_WRL,2021,86.92754,93.83333,91.26919,Unknown
+2003,World,OWID_WRL,2022,87.15536,93.8974,91.50098,Unknown
+2004,World,OWID_WRL,2023,87.35603,93.93184,91.67273,Unknown
+2005,Yemen,YEM,1994,37.0,83.0,35.0,Asia
+2006,Yemen,YEM,2006,37.0,72.38,65.66,Asia
+2007,Yemen,YEM,2013,37.0,72.38,64.08,Asia
+2008,Yemen,YEM,2023,37.0,61.76,76.91698,Asia
+2009,Zambia,ZMB,1990,65.0,67.0,66.0,Africa
+2010,Zambia,ZMB,1999,68.0,73.0,66.0,Africa
+2011,Zambia,ZMB,2002,69.0,78.0,66.0,Africa
+2012,Zambia,ZMB,2010,83.0,91.0,87.0,Africa
+2013,Zambia,ZMB,2018,71.1323,82.44786,72.90992,Africa
+2015,Zimbabwe,ZWE,1992,84.0,97.0,94.0,Africa
+2016,Zimbabwe,ZWE,2009,88.613775,93.886915,95.65,Africa
+2017,Zimbabwe,ZWE,2014,88.613775,93.886915,96.31,Africa
+2018,Zimbabwe,ZWE,2019,93.22755,90.77383,94.2159,Africa
